@@ -106,6 +106,10 @@
   function navigation(root) {
     let daten = null, stand = '', filter = { st: 'offen', art: '', herkunft: '', q: '' };
     const rahmen = el('div', 'iss-filter'), liste = el('div', 'iss-liste'), fuss = el('p', 'iss-stand');
+    // the issues that have a Monitum (a documented case under monita/): their card links to it
+    let monita = new Set();
+    if (root.dataset.monitaListe) fetch(root.dataset.monitaListe).then(r => r.ok ? r.json() : null)
+      .then(j => { if (j) { monita = new Set((j.monita || []).map(m => m.id)); if (daten) zeichnen(); } }).catch(() => {});
 
     const alle = () => daten ? [...(daten.issues || []).map(i => ({ ...i, _h: 'sammlung' })), ...(daten.plattform || []).map(i => ({ ...i, _h: 'plattform' }))] : [];
     const passt = (i, f) => (f.st === 'alle' || (f.st === 'offen' ? OFFEN.has(i.status) : i.status === f.st))
@@ -150,6 +154,10 @@
       zeile('Bereich', (BEREICH[i.bereich] || i.bereich) + (i._h === 'plattform' ? ' · alle Sammlungen' : ''));
       zeile('Meldungen', i.n_meldungen ? String(i.n_meldungen) : '');
       b.append(dl);
+      if (monita.has(i.id) && root.dataset.monita) {
+        const a = el('a', 'iss-knopf iss-leise', 'Ursache, Korrektur und Tests ansehen →'); a.href = root.dataset.monita + i.id + '/';
+        const p = el('p', 'iss-reihe'); p.append(a); b.append(p);
+      }
       d.append(b);
       return d;
     }

@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-7",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:47",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-7",
+    "fall": "Datum und Ort eines Briefs nicht gefunden, obwohl sie im Briefkopf und im Register stehen",
+    "regel": "Registerdaten gehören zur Evidenz jeder Frage; wo eine Sammlung auf das Register einer anderen verweist, folgt die Frage diesem Verweis.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "4 Testinstanzen halten den Fall fest. 4 von 4 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Registerdaten gehören zur Evidenz jeder Frage; wo eine Sammlung auf das Register einer anderen verweist, folgt die Frage diesem Verweis."
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-7",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "4",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "3",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "4 / 4",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-31.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "4 von 4 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

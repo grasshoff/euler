@@ -1,0 +1,50 @@
+{
+ "monitum": "EULER-9",
+ "zweck": "loesung",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:52",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "card": {
+    "kicker": "Monitum EULER-9 · gemeldet am 24. 11. 2026",
+    "title": "Vorige Frage wird ungefragt übernommen, auch in einem neuen Tab",
+    "lines": [
+     "Die Lesart übernahm die vorige Frage als zweite Frage, setzte Goldbach als Autor und 1742 als Jahr und führte zur Behauptung, die Goldbach-Briefe enthielten die Aussage über die drei Primzahlen nicht. Das geschah auch in einem neu geöffneten Tab."
+    ]
+   },
+   "hold": 9,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026."
+  },
+  {
+   "id": "tests",
+   "card": {
+    "kicker": "Monitum EULER-9",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Der Dienst entfernt eine wörtlich angehängte vorige Frage der Sitzung, bevor er die Frage liest.",
+     "Die Sitzung gehört zum Tab; ein neuer Tab beginnt ein neues Gespräch. Beim Anklicken des Felds wird die beantwortete Frage markiert, sodass eine …",
+     "Die vorige Frage wird nur angeboten, wenn sie höchstens 30 Minuten alt ist und zum selben Dokument gestellt wurde."
+    ]
+   },
+   "hold": 8,
+   "caption": "2 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

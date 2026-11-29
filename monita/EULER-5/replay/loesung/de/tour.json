@@ -1,0 +1,77 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:45",
+ "title": "EULER-5: so ist es gelöst",
+ "lead": "Auswertung meldet „erfüllt“ ohne einen einzigen Beleg",
+ "monitum": "EULER-5",
+ "zweck": "loesung",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-5 · gemeldet am 24. 11. 2026",
+    "title": "Auswertung meldet „erfüllt“ ohne einen einzigen Beleg",
+    "lines": [
+     "Mit null Belegen meldete die Auswertung „every answerable aspect has a grounded statement: met“."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "tests",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-5",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Ein Aspekt gilt nur als beantwortet, wenn eine Aussage auf Evidenz ruht (Stelle, Einheit, Träger); Zeilen der Vorlage und Zahlen des Laufs zählen …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "2 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

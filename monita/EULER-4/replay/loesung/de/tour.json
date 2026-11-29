@@ -1,0 +1,79 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:45",
+ "title": "EULER-4: so ist es gelöst",
+ "lead": "Suchbericht nennt für „Goldbach-Vermutung“ nur Formen von „impar“",
+ "monitum": "EULER-4",
+ "zweck": "loesung",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-4 · gemeldet am 24. 11. 2026",
+    "title": "Suchbericht nennt für „Goldbach-Vermutung“ nur Formen von „impar“",
+    "lines": [
+     "Die Antwort meldete, gesucht worden sei „Goldbach-Vermutung → impar, impares, impari, imparibus, impero“. Tatsächlich sucht das Erläuterungsgedächtnis den Begriff über sieben Wendungen der Zeit, darunter „aggregatum trium numerorum primorum“; der Bericht …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "tests",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-4",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "5",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "4",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "5 / 5",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Der Suchbericht nennt die Wendungen selbst, die spezifischste zuerst.",
+     "Jede gemessene Wendung neu ausgezählt: über alle Briefe des gemessenen Bands, mit den Wortklassen, mit denen gesucht wird, am heutigen Index (853 …",
+     "Aktivierungsregel: aktiv ist eine gemessene Wendung ab Präzision 0,5; eine in eine andere Sammlung übernommene Wendung braucht dazu mindestens zwei …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "5 von 5 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:45",
+ "title": "EULER-4: das allgemeine Problem",
+ "lead": "Ein Bericht über die Suche zeigt, womit gesucht wurde, in der Form, in der gesucht wurde; eine gekürzte Liste darf den Sinn nicht ändern.",
+ "monitum": "EULER-4",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-4",
+    "fall": "Suchbericht nennt für „Goldbach-Vermutung“ nur Formen von „impar“",
+    "regel": "Ein Bericht über die Suche zeigt, womit gesucht wurde, in der Form, in der gesucht wurde; eine gekürzte Liste darf den Sinn nicht ändern.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "5 Testinstanzen halten den Fall fest. 5 von 5 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Ein Bericht über die Suche zeigt, womit gesucht wurde, in der Form, in der gesucht wurde; eine gekürzte Liste darf den Sinn nicht ändern."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Ein Bericht über die Suche zeigt, womit gesucht wurde, in der Form, in der gesucht wurde; eine gekürzte Liste darf den Sinn nicht ändern.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-4",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "5",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "4",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "5 / 5",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-8, EULER-10, EULER-11, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "5 von 5 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

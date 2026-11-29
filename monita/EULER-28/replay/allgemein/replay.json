@@ -1,0 +1,127 @@
+{
+ "monitum": "EULER-28",
+ "zweck": "allgemein",
+ "instanz": "EULER-28.9",
+ "stand": "geprueft",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:50",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-28",
+    "fall": "Drei Stücke des Bands fehlten der Briefliste (Entwurf 3ᵈ, Briefe 184a und 188a von Johann Albrecht Euler)",
+    "regel": "Eine Liste, die aus Kopfzeilen gelesen wird, ist an der Zählung des Bands zu prüfen – eine Nummer mit Zusatz (a, d) ist ein eigenes Stück. Was ein Muster nicht liest, fehlt ohne Meldung.",
+    "regel_nr": "Prüfgrundsatz K1",
+    "t_regel": "Die Regel",
+    "schutz": "9 Testinstanzen halten den Fall fest. 9 von 9 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Eine Liste, die aus Kopfzeilen gelesen wird, ist an der Zählung des Bands zu prüfen – eine Nummer mit Zusatz (a, d) ist ein eigenes Stück. Was ein Muster nicht liest, …"
+  },
+  {
+   "id": "a-seite",
+   "do": [
+    {
+     "open": "http://127.0.0.1:5001/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=114"
+    },
+    {
+     "wait": "document.querySelector('#textContainer') && document.querySelector('#textContainer').innerText.length > 100"
+    },
+    {
+     "settle": true
+    }
+   ],
+   "focus": ".text-panel",
+   "hold": 4,
+   "caption": "Dieselbe Regel an einer anderen Anfrage: Die Seite, die der Leser geöffnet hat: Scan 114."
+  },
+  {
+   "id": "a-frage",
+   "do": [
+    {
+     "key": "Escape"
+    },
+    {
+     "click": "#fm-reiter .fm-tab[data-tab=anfrage]"
+    },
+    {
+     "wait": "!!document.querySelector('.bd-an-eingabe textarea, .bd-an-eingabe input')"
+    },
+    {
+     "click": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "type": "Which letter is this, and what is its date?"
+    },
+    {
+     "sleep": 0.4
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 5,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: Which letter is this, and what is its date?"
+  },
+  {
+   "id": "a-antwort",
+   "do": [
+    {
+     "enter": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "wait": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a && [...a.querySelectorAll('.bd-stufe-titel')].some(e=>/Antwort|Answer/.test(e.textContent)) && a.innerText.length > 40 && ![...a.querySelectorAll('.bd-fortschritt')].some(e=>e.offsetParent!==null)})()"
+    },
+    {
+     "settle": true
+    },
+    {
+     "js": "(()=>{const t=[...document.querySelectorAll('.bd-an-ausgabe .bd-stufe-titel')].find(e=>/Antwort|Answer/.test(e.textContent)); if(t) t.scrollIntoView({block:'start'}); return true})()"
+    },
+    {
+     "sleep": 0.8
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 8,
+   "timeout": 300,
+   "caption": "Die Antwort heute: sie nennt January 6th.",
+   "pruefe": {
+    "text": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a?a.innerText:''})()",
+    "enthaelt": [
+     "January 6th"
+    ],
+    "enthaelt_nicht": [
+     "January 8th"
+    ]
+   }
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-28",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "9",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "3",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "9 / 9",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-10, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "9 von 9 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

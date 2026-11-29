@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-23",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:49",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-23",
+    "fall": "Zweite Kopie von IVA 4: „&c.“ und „&“ fehlten an 395 Stellen",
+    "regel": "Ein Werkzeug, das Seiten umschreibt, vergleicht den Text vor dem Einlesen mit dem Text nach dem Schreiben – nie die eingelesene Seite mit sich selbst. Ein nachsichtiger Parser ist kein Leser für Bestandsdaten.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "3 Testinstanzen halten den Fall fest. 2 von 3 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Ein Werkzeug, das Seiten umschreibt, vergleicht den Text vor dem Einlesen mit dem Text nach dem Schreiben – nie die eingelesene Seite mit sich selbst. Ein nachsichtiger …"
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-23",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "3",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "2",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 3",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-9, EULER-10, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "2 von 3 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "monitum": "EULER-3",
+ "zweck": "loesung",
+ "instanz": "EULER-3.1",
+ "stand": "geprueft",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:45",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "card": {
+    "kicker": "Monitum EULER-3 · gemeldet am 24. 11. 2026",
+    "title": "Frage bei geöffneter Seite wird als Frage an den ganzen Bestand gelesen",
+    "lines": [
+     "Bei geöffneter erster Seite eines Briefs (IVA 4, Nr. 51, S. 189) ging die Frage nach Datum und Ort dieses Briefs an den ganzen Bestand und fand nichts. Was der Leser vor sich hatte, wurde nie gelesen."
+    ]
+   },
+   "hold": 9,
+   "caption": "Bei geöffneter erster Seite eines Briefs (IVA 4, Nr. 51, S. 189) ging die Frage nach Datum und Ort dieses Briefs an den ganzen Bestand und fand …"
+  },
+  {
+   "id": "vorher",
+   "scene": "monitaVorher",
+   "hold": 9,
+   "scene_data": {
+    "kicker": "Vorher · EULER-3",
+    "frage": "On which date did Goldbach write to Euler that every number greater than 2 is a sum of three primes, and from where?",
+    "vorher": "No document satisfies the question with recorded values.",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+  },
+  {
+   "id": "seite",
+   "do": [
+    {
+     "open": "http://127.0.0.1:5001/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+    },
+    {
+     "wait": "document.querySelector('#textContainer') && document.querySelector('#textContainer').innerText.length > 100"
+    },
+    {
+     "settle": true
+    }
+   ],
+   "focus": ".text-panel",
+   "hold": 4,
+   "caption": "Die Seite, die der Leser geöffnet hat: Scan 198."
+  },
+  {
+   "id": "frage",
+   "do": [
+    {
+     "key": "Escape"
+    },
+    {
+     "click": "#fm-reiter .fm-tab[data-tab=anfrage]"
+    },
+    {
+     "wait": "!!document.querySelector('.bd-an-eingabe textarea, .bd-an-eingabe input')"
+    },
+    {
+     "click": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "type": "On which date did Goldbach write to Euler that every number greater than 2 is a sum of three primes, and from where?"
+    },
+    {
+     "sleep": 0.4
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 5,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: On which date did Goldbach write to Euler that every number greater than 2 is a sum of three primes, and …"
+  },
+  {
+   "id": "antwort",
+   "do": [
+    {
+     "enter": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "wait": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a && [...a.querySelectorAll('.bd-stufe-titel')].some(e=>/Antwort|Answer/.test(e.textContent)) && a.innerText.length > 40 && ![...a.querySelectorAll('.bd-fortschritt')].some(e=>e.offsetParent!==null)})()"
+    },
+    {
+     "settle": true
+    },
+    {
+     "js": "(()=>{const t=[...document.querySelectorAll('.bd-an-ausgabe .bd-stufe-titel')].find(e=>/Antwort|Answer/.test(e.textContent)); if(t) t.scrollIntoView({block:'start'}); return true})()"
+    },
+    {
+     "sleep": 0.8
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 8,
+   "timeout": 300,
+   "caption": "Die Antwort heute: sie nennt Moscow, June 7th, 1742.",
+   "pruefe": {
+    "text": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a?a.innerText:''})()",
+    "enthaelt": [
+     "Moscow",
+     "June 7th",
+     "1742"
+    ],
+    "enthaelt_nicht": []
+   }
+  },
+  {
+   "id": "tests",
+   "card": {
+    "kicker": "Monitum EULER-3",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "1",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 1",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Neue Stufe „offene Einheit zuerst“: Mit geöffneter Seite wird zuerst der ganze Brief gelesen, zu dem die Seite gehört (alle Seiten, samt Übersetzung …"
+    ]
+   },
+   "hold": 8,
+   "caption": "1 von 1 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

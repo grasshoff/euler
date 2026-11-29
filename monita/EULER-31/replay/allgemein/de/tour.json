@@ -1,0 +1,151 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:51",
+ "title": "EULER-31: das allgemeine Problem",
+ "lead": "Ein Dokument steht einmal. Zwei Kopien derselben Lesung laufen auseinander, sobald eine bearbeitet wird; der Vergleich beider ist dann zugleich die schärfste Prüfung jeder einzelnen (er fand, was …",
+ "monitum": "EULER-31",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-31",
+    "fall": "OO IVA 4 stand in zwei auseinandergelaufenen Kopien; eine hatte 153 Zeichen verloren",
+    "regel": "Ein Dokument steht einmal. Zwei Kopien derselben Lesung laufen auseinander, sobald eine bearbeitet wird; der Vergleich beider ist dann zugleich die schärfste Prüfung jeder einzelnen (er fand, was keine Regel an einer Kopie allein finden konnte).",
+    "regel_nr": "Prüfgrundsatz K1",
+    "t_regel": "Die Regel",
+    "schutz": "4 Testinstanzen halten den Fall fest. 4 von 4 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Ein Dokument steht einmal. Zwei Kopien derselben Lesung laufen auseinander, sobald eine bearbeitet wird; der Vergleich beider ist dann zugleich die schärfste Prüfung …"
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Ein Dokument steht einmal. Zwei Kopien derselben Lesung laufen auseinander, sobald eine bearbeitet wird; der Vergleich beider ist dann zugleich die schärfste Prüfung …",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "a-seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Dieselbe Regel an einer anderen Anfrage (aus EULER-8): Die Seite, die der Leser geöffnet hat: Scan 200.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.6254,
+    0.06,
+    0.3746,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 4,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=200"
+  },
+  {
+   "id": "a-frage",
+   "frame": "frames/02.webp",
+   "pre": null,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: Which earlier scholar does Euler say already suspected that the impacts of a pendulum cannot drive a ship …",
+   "key": [],
+   "target": [
+    0.9667,
+    0.7241,
+    0.0333,
+    0.0913
+   ],
+   "clicks": 1,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 5,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=200&bedeutung=1"
+  },
+  {
+   "id": "a-antwort",
+   "frame": "frames/03.webp",
+   "pre": null,
+   "caption": "Die Antwort heute: sie nennt Bernoulli, Cramer.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=200&bedeutung=1"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-31",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "4",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "0",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "4 / 4",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-7, EULER-8, EULER-10, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "4 von 4 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

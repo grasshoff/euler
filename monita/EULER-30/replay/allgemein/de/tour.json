@@ -1,0 +1,104 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:50",
+ "title": "EULER-30: das allgemeine Problem",
+ "lead": "Wo eine Quelle selbst auf die andere verweist, gilt ihr Verweis vor jedem erschlossenen Abgleich.",
+ "monitum": "EULER-30",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-30",
+    "fall": "17 Briefe von IVA 4 stehen doppelt im Briefregister (der Abgleich mit dem Verzeichnis verfehlt Daten alten Stils)",
+    "regel": "Wo eine Quelle selbst auf die andere verweist, gilt ihr Verweis vor jedem erschlossenen Abgleich.",
+    "regel_nr": "Prüfgrundsatz K3",
+    "t_regel": "Die Regel",
+    "schutz": "4 Testinstanzen halten den Fall fest. 4 von 4 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Wo eine Quelle selbst auf die andere verweist, gilt ihr Verweis vor jedem erschlossenen Abgleich."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Wo eine Quelle selbst auf die andere verweist, gilt ihr Verweis vor jedem erschlossenen Abgleich.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "a-seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Dieselbe Regel an einer anderen Anfrage (aus EULER-10): Eintrag von Brief Nr. 51 im Inhaltsverzeichnis: dort steht Moscow.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.0,
+    0.535,
+    0.2492,
+    0.07
+   ],
+   "zoom": 1.5,
+   "chrome": true,
+   "hold": 7,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-30",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "4",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "2",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "4 / 4",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-10, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "4 von 4 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

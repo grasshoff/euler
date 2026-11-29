@@ -1,0 +1,83 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-14: das allgemeine Problem",
+ "lead": "Keine Regel für Auslassungspunkte (\\ldots oder \\cdots wie gedruckt) und keine für mehrzeilige Formeln; jede gedruckte Zeile wurde als eigene Formel geschrieben.",
+ "monitum": "EULER-14",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-14",
+    "fall": "Auslassungspunkte auf falscher Höhe; Folgezeilen zentriert statt ausgerichtet",
+    "regel": "Keine Regel für Auslassungspunkte (\\ldots oder \\cdots wie gedruckt) und keine für mehrzeilige Formeln; jede gedruckte Zeile wurde als eigene Formel geschrieben.",
+    "regel_nr": "",
+    "t_regel": "Die Ursache",
+    "schutz": "3 Testinstanzen halten den Fall fest. 2 von 3 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Keine Regel für Auslassungspunkte (\\ldots oder \\cdots wie gedruckt) und keine für mehrzeilige Formeln; jede gedruckte Zeile wurde als eigene Formel geschrieben."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Keine Regel für Auslassungspunkte (\\ldots oder \\cdots wie gedruckt) und keine für mehrzeilige Formeln; jede gedruckte Zeile wurde als eigene Formel geschrieben.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-14",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "3",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 3",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-12, EULER-13, EULER-15, EULER-24, EULER-25.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "2 von 3 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

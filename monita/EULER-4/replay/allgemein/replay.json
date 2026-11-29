@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-4",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:45",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-4",
+    "fall": "Suchbericht nennt für „Goldbach-Vermutung“ nur Formen von „impar“",
+    "regel": "Ein Bericht über die Suche zeigt, womit gesucht wurde, in der Form, in der gesucht wurde; eine gekürzte Liste darf den Sinn nicht ändern.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "5 Testinstanzen halten den Fall fest. 5 von 5 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Ein Bericht über die Suche zeigt, womit gesucht wurde, in der Form, in der gesucht wurde; eine gekürzte Liste darf den Sinn nicht ändern."
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-4",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "5",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "4",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "5 / 5",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-8, EULER-10, EULER-11, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "5 von 5 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

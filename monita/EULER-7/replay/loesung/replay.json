@@ -1,0 +1,137 @@
+{
+ "monitum": "EULER-7",
+ "zweck": "loesung",
+ "instanz": "EULER-7.1",
+ "stand": "geprueft",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:47",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "card": {
+    "kicker": "Monitum EULER-7 · gemeldet am 24. 11. 2026",
+    "title": "Datum und Ort eines Briefs nicht gefunden, obwohl sie im Briefkopf und im Register stehen",
+    "lines": [
+     "Bei geöffnetem Brief kannte der Seitenrahmen keinen Brief („no letter frame“); der Name „Goldbach“ wurde als Verfasser des Bands gesucht, dessen Verfasser Euler ist (0 von 84 Dokumenten)."
+    ]
+   },
+   "hold": 9,
+   "caption": "Bei geöffnetem Brief kannte der Seitenrahmen keinen Brief („no letter frame“); der Name „Goldbach“ wurde als Verfasser des Bands gesucht, dessen …"
+  },
+  {
+   "id": "vorher",
+   "scene": "monitaVorher",
+   "hold": 9,
+   "scene_data": {
+    "kicker": "Vorher · EULER-7",
+    "frage": "On which date and from which place did Goldbach write the letter on this page?",
+    "vorher": "Scope: the open page. No document satisfies the question with recorded values. The reading fixed verfasser = Goldbach, Christian",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+  },
+  {
+   "id": "seite",
+   "do": [
+    {
+     "open": "http://127.0.0.1:5001/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=199"
+    },
+    {
+     "wait": "document.querySelector('#textContainer') && document.querySelector('#textContainer').innerText.length > 100"
+    },
+    {
+     "settle": true
+    }
+   ],
+   "focus": ".text-panel",
+   "hold": 4,
+   "caption": "Die Seite, die der Leser geöffnet hat: Scan 199."
+  },
+  {
+   "id": "frage",
+   "do": [
+    {
+     "key": "Escape"
+    },
+    {
+     "click": "#fm-reiter .fm-tab[data-tab=anfrage]"
+    },
+    {
+     "wait": "!!document.querySelector('.bd-an-eingabe textarea, .bd-an-eingabe input')"
+    },
+    {
+     "click": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "type": "On which date and from which place did Goldbach write the letter on this page?"
+    },
+    {
+     "sleep": 0.4
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 5,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: On which date and from which place did Goldbach write the letter on this page?"
+  },
+  {
+   "id": "antwort",
+   "do": [
+    {
+     "enter": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "wait": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a && [...a.querySelectorAll('.bd-stufe-titel')].some(e=>/Antwort|Answer/.test(e.textContent)) && a.innerText.length > 40 && ![...a.querySelectorAll('.bd-fortschritt')].some(e=>e.offsetParent!==null)})()"
+    },
+    {
+     "settle": true
+    },
+    {
+     "js": "(()=>{const t=[...document.querySelectorAll('.bd-an-ausgabe .bd-stufe-titel')].find(e=>/Antwort|Answer/.test(e.textContent)); if(t) t.scrollIntoView({block:'start'}); return true})()"
+    },
+    {
+     "sleep": 0.8
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 8,
+   "timeout": 300,
+   "caption": "Die Antwort heute: sie nennt Moscow, 1742.",
+   "pruefe": {
+    "text": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a?a.innerText:''})()",
+    "enthaelt": [
+     "Moscow",
+     "1742"
+    ],
+    "enthaelt_nicht": []
+   }
+  },
+  {
+   "id": "tests",
+   "card": {
+    "kicker": "Monitum EULER-7",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "4",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "3",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "4 / 4",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Fragen zu einem Briefband laufen in der Sammlung, die seine Briefe verzeichnet.",
+     "Datum und Ort werden aus dem Kopf des geöffneten Briefs wörtlich belegt; den Ort des Verzeichnisses nennt die Antwort nur, wenn ihn der Briefkopf …",
+     "In den Werkbänden wird eine im Text genannte Person über das Register gesucht (54 921 gebundene Nennungen; dazu Namensschlüssel und Wortformen), …"
+    ]
+   },
+   "hold": 8,
+   "caption": "4 von 4 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

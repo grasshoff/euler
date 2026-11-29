@@ -1,0 +1,50 @@
+{
+ "monitum": "EULER-4",
+ "zweck": "loesung",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:45",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "card": {
+    "kicker": "Monitum EULER-4 · gemeldet am 24. 11. 2026",
+    "title": "Suchbericht nennt für „Goldbach-Vermutung“ nur Formen von „impar“",
+    "lines": [
+     "Die Antwort meldete, gesucht worden sei „Goldbach-Vermutung → impar, impares, impari, imparibus, impero“. Tatsächlich sucht das Erläuterungsgedächtnis den Begriff über sieben Wendungen der Zeit, darunter „aggregatum trium numerorum primorum“; der Bericht …"
+    ]
+   },
+   "hold": 9,
+   "caption": "Die Antwort meldete, gesucht worden sei „Goldbach-Vermutung → impar, impares, impari, imparibus, impero“. Tatsächlich sucht das …"
+  },
+  {
+   "id": "tests",
+   "card": {
+    "kicker": "Monitum EULER-4",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "5",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "4",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "5 / 5",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Der Suchbericht nennt die Wendungen selbst, die spezifischste zuerst.",
+     "Jede gemessene Wendung neu ausgezählt: über alle Briefe des gemessenen Bands, mit den Wortklassen, mit denen gesucht wird, am heutigen Index (853 …",
+     "Aktivierungsregel: aktiv ist eine gemessene Wendung ab Präzision 0,5; eine in eine andere Sammlung übernommene Wendung braucht dazu mindestens zwei …"
+    ]
+   },
+   "hold": 8,
+   "caption": "5 von 5 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

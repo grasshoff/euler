@@ -1,0 +1,98 @@
+{
+ "monitum": "EULER-11",
+ "zweck": "loesung",
+ "instanz": "EULER-11.1",
+ "stand": "geprueft",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:49",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "card": {
+    "kicker": "Monitum EULER-11 · gemeldet am 24. 11. 2026",
+    "title": "Drei Seitenzählungen nebeneinander",
+    "lines": [
+     "Für Brief Nr. 51 nannte das Inhaltsverzeichnis „S. 198–201“ (Positionen im Scan); gedruckt sind es S. 189–192. Der Link mit p=198 öffnet S. 189, der Zähler im Viewer zeigte 197."
+    ]
+   },
+   "hold": 9,
+   "caption": "Für Brief Nr. 51 nannte das Inhaltsverzeichnis „S. 198–201“ (Positionen im Scan); gedruckt sind es S. 189–192. Der Link mit p=198 öffnet S. 189, der …"
+  },
+  {
+   "id": "vorher",
+   "scene": "monitaVorher",
+   "hold": 9,
+   "scene_data": {
+    "kicker": "Vorher · EULER-11",
+    "frage": "Seitenangabe von Brief Nr. 51 im Inhaltsverzeichnis",
+    "vorher": "S. 198–201",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+  },
+  {
+   "id": "seite",
+   "do": [
+    {
+     "open": "http://127.0.0.1:5001/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+    },
+    {
+     "wait": "document.querySelector('#textContainer') && document.querySelector('#textContainer').innerText.length > 100"
+    },
+    {
+     "wait": "!!document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\")"
+    },
+    {
+     "settle": true
+    },
+    {
+     "js": "(()=>{const e=document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\"); if(e) e.scrollIntoView({block:'center'}); return true})()"
+    },
+    {
+     "sleep": 0.6
+    }
+   ],
+   "focus": "#fm-nav li.fm-nav-k[aria-current]",
+   "zoom": 1.5,
+   "hold": 7,
+   "caption": "Seitenangabe von Brief Nr. 51 im Inhaltsverzeichnis: dort steht S. 189.",
+   "pruefe": {
+    "text": "(()=>{const e=document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\");return e?e.innerText:''})()",
+    "enthaelt": [
+     "S. 189"
+    ],
+    "enthaelt_nicht": [
+     "S. 198"
+    ]
+   }
+  },
+  {
+   "id": "tests",
+   "card": {
+    "kicker": "Monitum EULER-11",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "7",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "3",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "7 / 7",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Das Inhaltsverzeichnis nennt die Druckseite, wo der Speicher sie führt, sonst ausdrücklich „Scan N“.",
+     "Zähler und Link zählen gleich (ab 1).",
+     "Die Druckseite eines Scans ist die Zahl seines Kolumnentitels oder Seitenfußes nur dort, wo die Zahlen mit den Scans laufen (mindestens 3 Seiten …"
+    ]
+   },
+   "hold": 8,
+   "caption": "7 von 7 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-26",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:49",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-26",
+    "fall": "Belegregel hielt richtig belegte Aussagen für unbelegt (abweichende Auszeichnung)",
+    "regel": "Eine Regel, die sperrt, wird an dem geprüft, was sie sperrt – eine Stichprobe der gesperrten Aussagen, bevor sie gilt. Eine zu strenge Regel nimmt richtige Aussagen weg, und das zeigt nur die Lektüre des Weggenommenen.",
+    "regel_nr": "Prüfgrundsatz K2",
+    "t_regel": "Die Regel",
+    "schutz": "2 Testinstanzen halten den Fall fest. 2 von 2 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Eine Regel, die sperrt, wird an dem geprüft, was sie sperrt – eine Stichprobe der gesperrten Aussagen, bevor sie gilt. Eine zu strenge Regel nimmt richtige Aussagen …"
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-26",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "0",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-5, EULER-8, EULER-10, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "2 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

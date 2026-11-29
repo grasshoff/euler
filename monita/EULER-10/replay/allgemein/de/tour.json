@@ -1,0 +1,104 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-10: das allgemeine Problem",
+ "lead": "Keine abgeleitete Angabe aus einem einzelnen Feld; was der Bestand mehrfach führt, wird vor der Ausgabe gegeneinander geprüft.",
+ "monitum": "EULER-10",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-10",
+    "fall": "Falscher Absendeort im Briefverzeichnis von IVA 4 (Nr. 51: Berlin statt Moskau)",
+    "regel": "Keine abgeleitete Angabe aus einem einzelnen Feld; was der Bestand mehrfach führt, wird vor der Ausgabe gegeneinander geprüft.",
+    "regel_nr": "Prüfgrundsatz K3",
+    "t_regel": "Die Regel",
+    "schutz": "10 Testinstanzen halten den Fall fest. 10 von 10 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Keine abgeleitete Angabe aus einem einzelnen Feld; was der Bestand mehrfach führt, wird vor der Ausgabe gegeneinander geprüft."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Keine abgeleitete Angabe aus einem einzelnen Feld; was der Bestand mehrfach führt, wird vor der Ausgabe gegeneinander geprüft.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "a-seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Dieselbe Regel an einer anderen Anfrage: Einträge des Inhaltsverzeichnisses zu Scan 197 (Brief Nr. 51): dort steht Nr. 51.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.0,
+    0.535,
+    0.2492,
+    0.07
+   ],
+   "zoom": 1.5,
+   "chrome": true,
+   "hold": 7,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-10",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "10",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "7",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "10 / 10",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-5, EULER-8, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "10 von 10 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

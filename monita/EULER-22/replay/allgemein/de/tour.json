@@ -1,0 +1,83 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-22: das allgemeine Problem",
+ "lead": "Ein Zeichen, das im Druck in einer Formel steht, ist kein Lesefehler. Jeder Leser einer Seite – Anzeige, Verzeichnis, Index – liest eine Formel über Elementgrenzen hinweg als eine Formel.",
+ "monitum": "EULER-22",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-22",
+    "fall": "Abgesetzte Formel bleibt unformatiert, wenn ein Fußnotenzeichen in ihr steht",
+    "regel": "Ein Zeichen, das im Druck in einer Formel steht, ist kein Lesefehler. Jeder Leser einer Seite – Anzeige, Verzeichnis, Index – liest eine Formel über Elementgrenzen hinweg als eine Formel.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "2 Testinstanzen halten den Fall fest. 1 von 2 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Ein Zeichen, das im Druck in einer Formel steht, ist kein Lesefehler. Jeder Leser einer Seite – Anzeige, Verzeichnis, Index – liest eine Formel über Elementgrenzen …"
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Ein Zeichen, das im Druck in einer Formel steht, ist kein Lesefehler. Jeder Leser einer Seite – Anzeige, Verzeichnis, Index – liest eine Formel über Elementgrenzen …",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-22",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-10, EULER-11, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "1 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

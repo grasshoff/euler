@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EULER-24: Leseanweisung der Opera omnia: Hinweise je Lesemodell werden gestempelt, aber nicht gesendet — Opera Bernoulli Euler</title>
+  <meta name="description" content="Die Leseanweisung einer Sammlung wird aus Schichten zusammengesetzt (Grundtext, Hinweise je Lesemodell, Seitenklasse). Der Grundtext der Opera omnia hat ke">
+  <meta name="author" content="Gerd Graßhoff">
+  <meta property="og:title" content="EULER-24: Leseanweisung der Opera omnia: Hinweise je Lesemodell werden gestempelt, aber nicht gesendet — Opera Bernoulli Euler">
+  <meta property="og:description" content="Die Leseanweisung einer Sammlung wird aus Schichten zusammengesetzt (Grundtext, Hinweise je Lesemodell, Seitenklasse). Der Grundtext der Opera omnia hat ke">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/fonts.css?v=20261129120852">
+  <link rel="stylesheet" href="../../assets/landing.css?v=20261129120852">
+<!-- famulus:publisher:start -->
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="publisher" content="OpenScienceTechnology GmbH">
+<meta name="DC.publisher" content="OpenScienceTechnology GmbH">
+<meta name="DC.creator" content="Gerd Graßhoff">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://famulus.lettre.ai/euler/monita/EULER-24/", "publisher": {"@type": "Organization", "name": "OpenScienceTechnology GmbH", "address": {"@type": "PostalAddress", "streetAddress": "Im Wiesengrund 15A", "addressLocality": "47198 Duisburg", "addressCountry": "Deutschland"}}, "author": [{"@type": "Person", "name": "Gerd Graßhoff"}]}</script>
+<!-- famulus:publisher:end -->
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <p class="brand brand-lg"><a href="../../"><span>Opera</span> Bernoulli Euler</a></p>
+      <nav aria-label="Abschnitte">
+        <a href="../../lesen/">Anleitung</a>
+        <a href="../../bestand/">Bestand</a>
+        <a href="../../briefe/">Briefe</a>
+        <a href="../../luecken/">Lücken</a>
+        <a href="../../monita/" aria-current="page">Monita</a>
+        <a href="../../download/">Download</a>
+        <a href="../../#galerie">Blätter</a>
+        <a href="../../#quellen">Quellen</a>
+        <a href="https://famulus.lettre.ai/live/euler-opera/" target="_blank" rel="noopener">Edition</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="wrap mon">
+      <section class="story-hero mon-kopf">
+        <p class="kicker"><a href="../../monita/">Monita</a> › <a href="../../monita/#f-seitentext">Seitentext</a> › <a href="../../monita/#t-seitentext-lesung">Lesemodell und Leseanweisung</a> · EULER-24</p>
+        <h1>Leseanweisung der Opera omnia: Hinweise je Lesemodell werden gestempelt, aber nicht gesendet</h1>
+        <p class="mon-meta"><span class="iss-st iss-st-in_arbeit">zum Teil</span> <span>Eigene Prüfung, 26. 11. 2026</span></p>
+        
+      </section>
+      <section class="mon-schritt" id="gemeldet"><p class="mon-n">1</p><div><h2>Gemeldet</h2>
+        <p>Die Leseanweisung einer Sammlung wird aus Schichten zusammengesetzt (Grundtext, Hinweise je Lesemodell, Seitenklasse). Der Grundtext der Opera omnia hat keine Stelle für die Schichten: Die Hinweise je Lesemodell stehen im Vermerk jeder gelesenen Seite, im Wortlaut der Anweisung fehlen sie. Bei der Eneström-Sammlung und der Reihe IVA werden sie gesendet. Gefunden am 26.11.2026 beim Zusammensetzen der neuen Formelregeln.</p></div></section>
+      <section class="mon-schritt" id="loesung"><p class="mon-n">2</p><div><h2>So ist es gelöst</h2>
+        <p class="mon-leer">Zu diesem Fall ist noch kein Replay aufgenommen.</p>
+        </div></section>
+      <section class="mon-schritt" id="ursache"><p class="mon-n">3</p><div><h2>Ursache</h2><ul class="mon-ursachen"><li><a class="mon-klasse" href="../../monita/klasse/leseanweisung/">Leseanweisung</a> Der Grundtext nennt den Platzhalter für die Schichten nicht. <span class="mon-stelle">pdai/collections/eulerOO/ai-instructions/euleroo-ocr.base.j2</span></li><li><a class="mon-klasse" href="../../monita/klasse/ablauf/">Ablauf</a> Das Zusammensetzen vermerkt eine Schicht als verwendet, sobald ihre Datei vorhanden ist, auch wenn ihr Text nicht im Wortlaut steht. <span class="mon-stelle">ocr_runner/cure_config.py</span></li></ul></div></section>
+      <section class="mon-schritt" id="korrektur"><p class="mon-n">4</p><div><h2>Korrektur</h2><ul class="mon-korrekturen"><li><span class="mon-korr mon-korr-erledigt">erledigt, 26. 11. 2026</span> Der A/B-Lauf der Formelregeln hängt die Regeln für diese Sammlung an den Grundtext an, damit beide Arme denselben Unterschied messen. <span class="mon-stelle">integration/formel_ab.py</span></li><li><span class="mon-korr mon-korr-erledigt">erledigt, 26. 11. 2026</span> Vermerkt wird nur, was gesendet wurde. Hat der Grundtext keine Stelle für die Hinweise, nennt die zusammengesetzte Anweisung sie als nicht gesendet (unsent), der Seitenvermerk führt sie nicht, und die Prüfung der Anweisungsfamilie meldet es. Für die Opera omnia lautet der Vermerk ab jetzt „page-language, base“ – das, was das Lesemodell erhält. <span class="mon-stelle">ocr_runner/cure_config.py (compose), ocr_runner/partitur_check.py</span></li><li><span class="mon-korr mon-korr-offen">offen</span> Platzhalter in den Grundtext aufnehmen. Das ändert die geltende Anweisung der laufenden Lesung und geht deshalb über einen A/B-Vergleich (Warteschlange formeln-ab, im Tagesbudget). Bis dahin erhält das Lesemodell bei den Opera omnia den Grundtext ohne Hinweise.</li><li><span class="mon-korr mon-korr-offen">offen</span> Die Vermerke der schon gelesenen Seiten berichtigen (Schicht je Lesemodell streichen, wo sie nicht gesendet wurde).</li></ul></div></section>
+      <section class="mon-schritt" id="tests"><p class="mon-n">5</p><div><h2>Tests vorher und nachher</h2><p class="section-lead">3 Testinstanzen; 1 gaben vor der Korrektur den gemeldeten Zustand wieder, 2 von 3 geprüften bestehen jetzt.</p><details class="mon-test"><summary><span class="iss-id">EULER-24.1</span><span class="mon-test-art">Programmtest</span><span class="mon-test-was">Für eulerOO, eulerOO-IVA und enestroem und drei Lesemodelle: jede vermerkte Schicht steht im Wortlaut der Anweisung</span><span class="mon-test-e">vorher <span class="mon-erg mon-erg-verfehlt">verfehlt</span></span><span class="mon-test-e">nachher <span class="mon-erg mon-erg-bestanden">bestanden</span></span></summary><p><b>Nachher</b> (27. 11. 2026): 3 passed in 0.24s</p></details><details class="mon-test"><summary><span class="iss-id">EULER-24.2</span><span class="mon-test-art">Programmtest</span><span class="mon-test-was">Wo der Grundtext die Stelle hat (eulerOO-IVA, enestroem), werden die Hinweise weiter gesendet und vermerkt</span><span class="mon-test-e">vorher <span class="mon-erg mon-erg-kein">–</span></span><span class="mon-test-e">nachher <span class="mon-erg mon-erg-bestanden">bestanden</span></span></summary><p><b>Nachher</b> (27. 11. 2026): 2 passed in 0.12s</p></details><details class="mon-test"><summary><span class="iss-id">EULER-24.3</span><span class="mon-test-art">Programmtest</span><span class="mon-test-was">Die Opera omnia senden ihre Hinweise je Lesemodell (offen bis zum A/B-Vergleich der Anweisung)</span><span class="mon-test-e">vorher <span class="mon-erg mon-erg-kein">–</span></span><span class="mon-test-e">nachher <span class="mon-erg mon-erg-verfehlt">verfehlt</span></span></summary><p><b>Nachher</b> (27. 11. 2026): 1 failed in 0.12s — der Test schlägt fehl</p></details></div></section>
+      <section class="mon-schritt" id="allgemein"><p class="mon-n">6</p><div><h2>Das allgemeine Problem</h2>
+        <ul class="mon-lehren"><li>Ein Vermerk über ein Verfahren gibt wieder, was geschehen ist, nicht was vorgesehen war. Er wird aus dem Ergebnis gebildet (dem gesendeten Wortlaut), nicht aus den Zutaten (den vorhandenen Dateien).</li></ul>
+        <div class="gp mon-gp" data-guide="tour" data-base="replay/allgemein/" data-v="20261129120852" data-open="none" data-open-label="Selbst prüfen"></div><p class="mon-film"><a class="iss-knopf iss-leise" href="replay/allgemein/de/EULER-24-allgemein-de.mp4" download>Film herunterladen (MP4)</a></p>
+        <p class="mon-klassen"><a class="mon-klasse" href="../../monita/klasse/ablauf/">Ablauf</a><a class="mon-klasse" href="../../monita/klasse/leseanweisung/">Leseanweisung</a></p>
+        <h3>Verwandte Fälle</h3><ul class="mon-verwandt"><li><a href="../../monita/EULER-9/"><span class="iss-id">EULER-9</span> Vorige Frage wird ungefragt übernommen, auch in einem neuen Tab</a> <span class="iss-st iss-st-erledigt">gelöst</span></li><li><a href="../../monita/EULER-12/"><span class="iss-id">EULER-12</span> Klammergruppe als Tabelle: die geschweifte Klammer fasst die Zeilen nicht zusammen</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-13/"><span class="iss-id">EULER-13</span> Formel für q: die Klammer endet vor der letzten Zeile</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-14/"><span class="iss-id">EULER-14</span> Auslassungspunkte auf falscher Höhe; Folgezeilen zentriert statt ausgerichtet</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-15/"><span class="iss-id">EULER-15</span> Wurzel mit Überstrich und Klammern statt Wurzelzeichen mit Klammern</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-17/"><span class="iss-id">EULER-17</span> Lagen Quelldateien des Bands vor? Was ist bewusste Modernisierung?</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-23/"><span class="iss-id">EULER-23</span> Zweite Kopie von IVA 4: „&amp;c.“ und „&amp;“ fehlten an 395 Stellen</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-25/"><span class="iss-id">EULER-25</span> Kursive Wörter als Formel gelesen</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li></ul><p class="mon-m">und 1 weitere in den Klassen oben.</p></div></section>
+      <nav class="mon-blatt" aria-label="Weitere Fälle"><a href="../../monita/EULER-16/">← EULER-16</a><a href="../../monita/#f-seitentext">Alle Fälle: Seitentext</a><a href="../../monita/EULER-29/">EULER-29 →</a></nav>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><p>Opera Bernoulli Euler</p><p>Gerd Graßhoff, Humboldt-Universität zu Berlin, Forschungsinstitut des Deutschen Museums. Die Opera omnia Leonhard Eulers sind Teil der digitalen Plattform Opera Bernoulli Euler (<a href="https://famulus.lettre.ai/euler/">famulus.lettre.ai/euler</a>); die Projektleitung hat Gerd Graßhoff.</p></div>
+      <div><p><a href="../../data/manifest.json">Datenmanifest</a> · Stand 29. November 2026</p></div>
+    </div>
+    <div class="wrap"><div class="sibs"><span>Weitere Projekte:</span> <span class="sib-row"><a href="../../../kepler/">Kepler</a><a href="../../../brahe/">Brahe</a><a href="../../../kopernikus/">Kopernikus</a><a href="../../../hevelius/">Hevelius</a><a href="../../../babylon/">Babylonische Astronomie</a><a href="../../../sonnenuhren/">Ancient Sundials</a><a href="../../../kausalitaet/">Kausalität</a><a href="../../../medieval/">Mittelalterliche Handschriften</a><a href="../../../physics20c/">Physik 20. Jh.</a><a href="../../../arxiv/">Publikationen</a><a href="../../../elucidation/">Elucidation</a><a href="../../../famulus/">Famulus</a><a href="https://famulus.lettre.ai/karman/">Kármán-Nachlass</a><a href="../../../karman-schau/">karman-schau</a><a href="../../../karman-vortrag/">karman-vortrag</a><a href="../../../kirch/">Kirch Collection</a><a href="../../../tractatus-typoskripte/">Tractatus-Typoskripte</a><a href="../../../uebersicht/">Übersicht</a><a href="../../../wittgenstein-mechanik/">Wittgenstein und die Mechanik</a></span></div></div>
+  </footer>
+
+  <script src="../../assets/vendor/d3.v7.min.js?v=20261129120852"></script>
+  <script src="../../data/bundle.js?v=20261129120852"></script>
+  <script src="../../assets/js/charts.js?v=20261129120852"></script>
+  <script src="../../assets/js/guide.js?v=20261129120852"></script>
+  <script src="../../assets/js/guide-player.js?v=20261129120852"></script>
+  <script src="../../assets/js/monita-scenes.js?v=20261129120852"></script>
+  <script src="../../assets/js/scrolly.js?v=20261129120852"></script>
+<!-- famulus:publisher:start -->
+<p class="famulus-publisher" style="max-width:46rem;margin:2.5rem auto 1.5rem;padding:.7rem 16px 0;border-top:2px solid #c8a22a;font:13px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;opacity:.8">Herausgegeben von der OpenScienceTechnology GmbH · <a style="color:inherit" href="/impressum/">Impressum</a> · <a style="color:inherit" href="/datenschutz/">Datenschutz</a> · <a style="color:inherit" href="/certificate/1.0/regeln/">Zertifikat und Regeln</a></p>
+<img class="famulus-publisher" src="https://vg05.met.vgwort.de/na/b7779015e3684440b83060dc904bdad0" width="1" height="1" alt="" loading="eager" referrerpolicy="no-referrer-when-downgrade" style="position:absolute">
+<script>(function(){try{var C="https://lettre.ngrok.dev/famulus-counter/api/hit",L=C.replace(/hit$/,'leave'),q=new URLSearchParams(location.search),v=Math.random().toString(36).slice(2,12),u=location.pathname;function S(a,b){navigator.sendBeacon?navigator.sendBeacon(a,b):fetch(a,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}S(C,JSON.stringify({u:u,r:document.referrer,m:"b7779015e3684440b83060dc904bdad0",v:v,c:q.get('c')||q.get('utm_campaign')||''}));var a=0,t=document.visibilityState=='visible'?Date.now():0,s=0,x='',g='',k='';function sc(){var h=document.documentElement;s=Math.max(s,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(h.scrollHeight,1)*100)))}addEventListener('scroll',sc,{passive:true});addEventListener('load',sc);sc();document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('a[href]');if(l&&/^https?:$/.test(l.protocol)){var i=l.host==location.host;x=i?'in':'out';g=i?l.pathname+l.hash:l.host;k=(l.getAttribute('aria-label')||l.textContent||'').replace(/\s+/g,' ').trim().slice(0,80);B()}},true);function B(){S(L,JSON.stringify({u:u,v:v,d:Math.round((a+(t?Date.now()-t:0))/1000),s:s,x:x,t:g,k:k}))}function F(){if(t){a+=Date.now()-t;t=0}B()}document.addEventListener('visibilitychange',function(){document.visibilityState=='hidden'?F():t=Date.now()});addEventListener('pagehide',function(){if(t)F()})}catch(e){}})();</script>
+<noscript><img src="https://lettre.ngrok.dev/famulus-counter/api/hit.gif?u=/euler/monita/EULER-24/&amp;m=b7779015e3684440b83060dc904bdad0" width="1" height="1" alt=""></noscript>
+<!-- famulus:publisher:end -->
+</body>
+</html>

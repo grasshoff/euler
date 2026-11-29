@@ -1,0 +1,174 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:47",
+ "title": "EULER-8: so ist es gelöst",
+ "lead": "Falsche Verneinung: „No earlier scholar is named“ auf einer Seite, die Jacob Bernoulli nennt",
+ "monitum": "EULER-8",
+ "zweck": "loesung",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-8 · gemeldet am 24. 11. 2026",
+    "title": "Falsche Verneinung: „No earlier scholar is named“ auf einer Seite, die Jacob Bernoulli nennt",
+    "lines": [
+     "Bei geöffneter Seite II 20, S. 139 (§ 18) antwortete Famulus, in den Stellen sei kein früherer Gelehrter genannt. Auf der Seite steht: „uti Celeb. IACOBUS BERNOULLI est suspicatus … errorem quendam commisit, quem Cl. CRAMERUS eius Commentator probe …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "vorher",
+   "kind": "scene",
+   "scene": "monitaVorher",
+   "scene_data": {
+    "kicker": "Vorher · EULER-8",
+    "frage": "Which earlier scholar does Euler say already suspected that the impacts of a pendulum cannot drive a ship forward, and what error does Euler attribute to him?",
+    "vorher": "… the passages that actually join pendulum and ship are Euler's own naval treatises, not a discussion of an earlier author.",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "card": {
+    "title": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Die Seite, die der Leser geöffnet hat: Scan 200.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.6254,
+    0.06,
+    0.3746,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 4,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=200"
+  },
+  {
+   "id": "frage",
+   "frame": "frames/02.webp",
+   "pre": null,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: Which earlier scholar does Euler say already suspected that the impacts of a pendulum cannot drive a ship …",
+   "key": [],
+   "target": [
+    0.9667,
+    0.7241,
+    0.0333,
+    0.0913
+   ],
+   "clicks": 1,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 5,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=200&bedeutung=1"
+  },
+  {
+   "id": "antwort",
+   "frame": "frames/03.webp",
+   "pre": null,
+   "caption": "Die Antwort heute: sie nennt Bernoulli, Cramer.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=200&bedeutung=1"
+  },
+  {
+   "id": "tests",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-8",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "7",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "2",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "7 / 7",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Beide Absatzleser lesen auch Text außerhalb der Absatz-Elemente; Endtags ohne Anfang werden vor dem Einlesen entfernt. Von 680 932 bestehenden …",
+     "Die geöffnete Seite wird mit ihren Nachbarseiten zuerst gelesen (wie EULER-3).",
+     "Antwortschranke: Eine vom Modell formulierte Aussage, dass etwas nicht vorkommt, wird zurückgehalten; an ihre Stelle tritt der Hinweis, dass die …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "7 von 7 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:50",
+ "title": "EULER-28: das allgemeine Problem",
+ "lead": "Eine Liste, die aus Kopfzeilen gelesen wird, ist an der Zählung des Bands zu prüfen – eine Nummer mit Zusatz (a, d) ist ein eigenes Stück. Was ein Muster nicht liest, fehlt ohne Meldung.",
+ "monitum": "EULER-28",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-28",
+    "fall": "Drei Stücke des Bands fehlten der Briefliste (Entwurf 3ᵈ, Briefe 184a und 188a von Johann Albrecht Euler)",
+    "regel": "Eine Liste, die aus Kopfzeilen gelesen wird, ist an der Zählung des Bands zu prüfen – eine Nummer mit Zusatz (a, d) ist ein eigenes Stück. Was ein Muster nicht liest, fehlt ohne Meldung.",
+    "regel_nr": "Prüfgrundsatz K1",
+    "t_regel": "Die Regel",
+    "schutz": "9 Testinstanzen halten den Fall fest. 9 von 9 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Eine Liste, die aus Kopfzeilen gelesen wird, ist an der Zählung des Bands zu prüfen – eine Nummer mit Zusatz (a, d) ist ein eigenes Stück. Was ein Muster nicht liest, …"
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Eine Liste, die aus Kopfzeilen gelesen wird, ist an der Zählung des Bands zu prüfen – eine Nummer mit Zusatz (a, d) ist ein eigenes Stück. Was ein Muster nicht liest, …",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "a-seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Dieselbe Regel an einer anderen Anfrage: Die Seite, die der Leser geöffnet hat: Scan 114.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.6254,
+    0.06,
+    0.3746,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 4,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=114"
+  },
+  {
+   "id": "a-frage",
+   "frame": "frames/02.webp",
+   "pre": null,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: Which letter is this, and what is its date?",
+   "key": [],
+   "target": [
+    0.9562,
+    0.7241,
+    0.0438,
+    0.0913
+   ],
+   "clicks": 1,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 5,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=114&bedeutung=1"
+  },
+  {
+   "id": "a-antwort",
+   "frame": "frames/03.webp",
+   "pre": null,
+   "caption": "Die Antwort heute: sie nennt January 6th.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=114&bedeutung=1"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-28",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "9",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "3",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "9 / 9",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-10, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "9 von 9 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

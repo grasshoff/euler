@@ -1,0 +1,83 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-15: das allgemeine Problem",
+ "lead": "Keine Regel für Wurzeln; die Modelle schreiben stets \\sqrt{…}, das den Überstrich erzeugt, und übernehmen die gedruckten Klammern zusätzlich.",
+ "monitum": "EULER-15",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-15",
+    "fall": "Wurzel mit Überstrich und Klammern statt Wurzelzeichen mit Klammern",
+    "regel": "Keine Regel für Wurzeln; die Modelle schreiben stets \\sqrt{…}, das den Überstrich erzeugt, und übernehmen die gedruckten Klammern zusätzlich.",
+    "regel_nr": "",
+    "t_regel": "Die Ursache",
+    "schutz": "2 Testinstanzen halten den Fall fest. 1 von 2 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Keine Regel für Wurzeln; die Modelle schreiben stets \\sqrt{…}, das den Überstrich erzeugt, und übernehmen die gedruckten Klammern zusätzlich."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Keine Regel für Wurzeln; die Modelle schreiben stets \\sqrt{…}, das den Überstrich erzeugt, und übernehmen die gedruckten Klammern zusätzlich.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-15",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-12, EULER-13, EULER-14, EULER-24, EULER-25.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "1 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

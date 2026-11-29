@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-22",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:49",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-22",
+    "fall": "Abgesetzte Formel bleibt unformatiert, wenn ein Fußnotenzeichen in ihr steht",
+    "regel": "Ein Zeichen, das im Druck in einer Formel steht, ist kein Lesefehler. Jeder Leser einer Seite – Anzeige, Verzeichnis, Index – liest eine Formel über Elementgrenzen hinweg als eine Formel.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "2 Testinstanzen halten den Fall fest. 1 von 2 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Ein Zeichen, das im Druck in einer Formel steht, ist kein Lesefehler. Jeder Leser einer Seite – Anzeige, Verzeichnis, Index – liest eine Formel über Elementgrenzen …"
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-22",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-10, EULER-11, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "1 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

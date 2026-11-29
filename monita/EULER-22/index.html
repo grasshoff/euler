@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EULER-22: Abgesetzte Formel bleibt unformatiert, wenn ein Fußnotenzeichen in ihr steht — Opera Bernoulli Euler</title>
+  <meta name="description" content="Steht innerhalb einer abgesetzten Formel ein Element – fast immer das Fußnotenzeichen am Ende, etwa „$$ … .&lt;fn&gt;6&lt;/fn&gt;$$“ –, sieht die Formelanzeige keine v">
+  <meta name="author" content="Gerd Graßhoff">
+  <meta property="og:title" content="EULER-22: Abgesetzte Formel bleibt unformatiert, wenn ein Fußnotenzeichen in ihr steht — Opera Bernoulli Euler">
+  <meta property="og:description" content="Steht innerhalb einer abgesetzten Formel ein Element – fast immer das Fußnotenzeichen am Ende, etwa „$$ … .&lt;fn&gt;6&lt;/fn&gt;$$“ –, sieht die Formelanzeige keine v">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/fonts.css?v=20261129120852">
+  <link rel="stylesheet" href="../../assets/landing.css?v=20261129120852">
+<!-- famulus:publisher:start -->
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="publisher" content="OpenScienceTechnology GmbH">
+<meta name="DC.publisher" content="OpenScienceTechnology GmbH">
+<meta name="DC.creator" content="Gerd Graßhoff">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://famulus.lettre.ai/euler/monita/EULER-22/", "publisher": {"@type": "Organization", "name": "OpenScienceTechnology GmbH", "address": {"@type": "PostalAddress", "streetAddress": "Im Wiesengrund 15A", "addressLocality": "47198 Duisburg", "addressCountry": "Deutschland"}}, "author": [{"@type": "Person", "name": "Gerd Graßhoff"}]}</script>
+<!-- famulus:publisher:end -->
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <p class="brand brand-lg"><a href="../../"><span>Opera</span> Bernoulli Euler</a></p>
+      <nav aria-label="Abschnitte">
+        <a href="../../lesen/">Anleitung</a>
+        <a href="../../bestand/">Bestand</a>
+        <a href="../../briefe/">Briefe</a>
+        <a href="../../luecken/">Lücken</a>
+        <a href="../../monita/" aria-current="page">Monita</a>
+        <a href="../../download/">Download</a>
+        <a href="../../#galerie">Blätter</a>
+        <a href="../../#quellen">Quellen</a>
+        <a href="https://famulus.lettre.ai/live/euler-opera/" target="_blank" rel="noopener">Edition</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="wrap mon">
+      <section class="story-hero mon-kopf">
+        <p class="kicker"><a href="../../monita/">Monita</a> › <a href="../../monita/#f-seitentext">Seitentext</a> › <a href="../../monita/#t-seitentext-formeln">Formeln</a> · EULER-22</p>
+        <h1>Abgesetzte Formel bleibt unformatiert, wenn ein Fußnotenzeichen in ihr steht</h1>
+        <p class="mon-meta"><span class="iss-st iss-st-in_arbeit">zum Teil</span> <span>Eigene Prüfung, 26. 11. 2026</span></p>
+        
+      </section>
+      <section class="mon-schritt" id="gemeldet"><p class="mon-n">1</p><div><h2>Gemeldet</h2>
+        <p>Steht innerhalb einer abgesetzten Formel ein Element – fast immer das Fußnotenzeichen am Ende, etwa „$$ … .&lt;fn&gt;6&lt;/fn&gt;$$“ –, sieht die Formelanzeige keine vollständige Formel und lässt den Quelltext stehen (IVA 4, S. 189). Im Bestand: 479 Formeln auf 353 Seiten der Opera omnia und 585 Formeln auf 441 Seiten der Eneström-Sammlung, davon 1 039 mit Fußnotenzeichen. Dieselben Formeln fehlen im Formelverzeichnis. Gefunden am 26.11.2026 bei der Prüfung der Antwortanzeige. <a href="https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198" target="_blank" rel="noopener">Stelle in der Edition öffnen (Scan 198) →</a></p></div></section>
+      <section class="mon-schritt" id="loesung"><p class="mon-n">2</p><div><h2>So ist es gelöst</h2>
+        <p class="mon-leer">Zu diesem Fall ist noch kein Replay aufgenommen.</p>
+        <p class="go-row"><a class="iss-knopf" href="https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198" target="_blank" rel="noopener">Selbst prüfen: in der Edition öffnen →</a></p></div></section>
+      <section class="mon-schritt" id="ursache"><p class="mon-n">3</p><div><h2>Ursache</h2><ul class="mon-ursachen"><li><a class="mon-klasse" href="../../monita/klasse/darstellung/">Darstellung</a> Die Formelanzeige sucht die Formelzeichen innerhalb eines zusammenhängenden Textstücks. Ein Fußnotenzeichen, das im Druck in oder an der Formel steht, ist ein eigenes Element und teilt das Textstück; die Formel blieb als Quelltext stehen. <span class="mon-stelle">pdai/viewer/ai-viewer/config/scripts/repro-xml.js</span></li><li><a class="mon-klasse" href="../../monita/klasse/daten/">Daten des Bestands</a> Das Formelverzeichnis las den Text je Element. Stand die Formel direkt im Seitenkörper, fehlte sie im Verzeichnis; stand sie in einem Absatz, geriet die Ziffer des Fußnotenzeichens in die Formel. <span class="mon-stelle">integration/formeln.py</span></li><li><a class="mon-klasse" href="../../monita/klasse/daten/">Daten des Bestands</a> Die Lesung ist kein Fehler: Das Zeichen ist im Druck an dieser Stelle gesetzt, am Ende der Formel oder hinter einem ihrer Glieder. Im Bestand 1 161 Formeln mit Fußnotenzeichen (Opera omnia 610, Reihe IVA 30, Eneström-Sammlung 521), dazu 13 mit einem Randzeichen.</li></ul></div></section>
+      <section class="mon-schritt" id="korrektur"><p class="mon-n">4</p><div><h2>Korrektur</h2><ul class="mon-korrekturen"><li><span class="mon-korr mon-korr-erledigt">erledigt, 26. 11. 2026</span> Anzeige: Die Formel wird als Ganzes gesetzt; das Fußnotenzeichen steht hochgestellt an seiner gedruckten Stelle und öffnet weiter die Anmerkung, ein Randzeichen steht hinter der Formel, ein Zeichen unmittelbar hinter einer abgesetzten Formel in deren Zeile. In Kraft in allen Editionen; geprüft in der Edition an Scan 198 (Formel gesetzt, Anmerkung 6 öffnet sich) und mit elf Testfällen aus echten Seiten. <span class="mon-stelle">repro-xml.js, famulus-fussnoten.js</span></li><li><span class="mon-korr mon-korr-erledigt">erledigt, 26. 11. 2026</span> Formelverzeichnis: Die Formel wird über das Element hinweg gelesen; das Zeichen gehört nicht zu ihrem TeX und ist eigens vermerkt. Seiten mit überzähligen Endmarken liest das Verzeichnis jetzt wie jeder andere Leser der Seite; es führt 1 115 348 Formeln. <span class="mon-stelle">integration/formeln.py</span></li><li><span class="mon-korr mon-korr-offen">offen</span> 26 Formeln, in denen ein anderes Element steht (Kursive um einzelne Buchstaben, oder die Seite hat einen Strukturfehler), am Faksimile nachlesen.</li></ul></div></section>
+      <section class="mon-schritt" id="tests"><p class="mon-n">5</p><div><h2>Tests vorher und nachher</h2><p class="section-lead">2 Testinstanzen; 1 gaben vor der Korrektur den gemeldeten Zustand wieder, 1 von 2 geprüften bestehen jetzt.</p><details class="mon-test"><summary><span class="iss-id">EULER-22.1</span><span class="mon-test-art">Programmtest</span><span class="mon-test-was">Acht Stücke aus echten Seiten (Zeichen am Ende, in der Mitte, vor dem Schlusspunkt, im Text, Randzeichen, Auszeichnung, ungepaart, dahinter)</span><span class="mon-test-e">vorher <span class="mon-erg mon-erg-kein">–</span></span><span class="mon-test-e">nachher <span class="mon-erg mon-erg-bestanden">bestanden</span></span></summary><p><b>Nachher</b> (27. 11. 2026): 8 passed in 0.19s</p></details><details class="mon-test"><summary><span class="iss-id">EULER-22.2</span><span class="mon-test-art">Wert im Bestand</span><span class="mon-test-was">IVA 4, Scan 198: die Formel mit dem Fußnotenzeichen steht im Verzeichnis</span><span class="mon-test-e">vorher <span class="mon-erg mon-erg-verfehlt">verfehlt</span></span><span class="mon-test-e">nachher <span class="mon-erg mon-erg-verfehlt">verfehlt</span></span></summary><p><b>Nachher</b> (27. 11. 2026): 0 — 0 statt 1</p><p><b>Prüfabfrage:</b> <code>SELECT count(*) FROM fo_formel WHERE collection = &#x27;eulerOO&#x27; AND doc_id = &#x27;978-3-0348-0892-7&#x27; AND pidx = 197 AND mit_element = &#x27;fn&#x27; AND abgesetzt</code></p><p><b>Erwartet:</b> Wert: 1</p></details></div></section>
+      <section class="mon-schritt" id="allgemein"><p class="mon-n">6</p><div><h2>Das allgemeine Problem</h2>
+        <ul class="mon-lehren"><li>Ein Zeichen, das im Druck in einer Formel steht, ist kein Lesefehler. Jeder Leser einer Seite – Anzeige, Verzeichnis, Index – liest eine Formel über Elementgrenzen hinweg als eine Formel.</li></ul>
+        <div class="gp mon-gp" data-guide="tour" data-base="replay/allgemein/" data-v="20261129120852" data-open="none" data-open-label="Selbst prüfen"></div><p class="mon-film"><a class="iss-knopf iss-leise" href="replay/allgemein/de/EULER-22-allgemein-de.mp4" download>Film herunterladen (MP4)</a></p>
+        <p class="mon-klassen"><a class="mon-klasse" href="../../monita/klasse/darstellung/">Darstellung</a><a class="mon-klasse" href="../../monita/klasse/daten/">Daten des Bestands</a></p>
+        <h3>Verwandte Fälle</h3><ul class="mon-verwandt"><li><a href="../../monita/EULER-4/"><span class="iss-id">EULER-4</span> Suchbericht nennt für „Goldbach-Vermutung“ nur Formen von „impar“</a> <span class="iss-st iss-st-erledigt">gelöst</span></li><li><a href="../../monita/EULER-8/"><span class="iss-id">EULER-8</span> Falsche Verneinung: „No earlier scholar is named“ auf einer Seite, die Jacob Bernoulli nennt</a> <span class="iss-st iss-st-erledigt">gelöst</span></li><li><a href="../../monita/EULER-10/"><span class="iss-id">EULER-10</span> Falscher Absendeort im Briefverzeichnis von IVA 4 (Nr. 51: Berlin statt Moskau)</a> <span class="iss-st iss-st-erledigt">gelöst</span></li><li><a href="../../monita/EULER-11/"><span class="iss-id">EULER-11</span> Drei Seitenzählungen nebeneinander</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-16/"><span class="iss-id">EULER-16</span> Textauszeichnung: Unterstreichung und Hochstellungen fehlen, Sternchen statt Kursive, Backslash vor „&amp;c.“</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-23/"><span class="iss-id">EULER-23</span> Zweite Kopie von IVA 4: „&amp;c.“ und „&amp;“ fehlten an 395 Stellen</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-26/"><span class="iss-id">EULER-26</span> Belegregel hielt richtig belegte Aussagen für unbelegt (abweichende Auszeichnung)</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li><li><a href="../../monita/EULER-27/"><span class="iss-id">EULER-27</span> Anstellung an einer Einrichtung, die erst nach dem Tod der Person gegründet wurde</a> <span class="iss-st iss-st-in_arbeit">zum Teil</span></li></ul><p class="mon-m">und 3 weitere in den Klassen oben.</p></div></section>
+      <nav class="mon-blatt" aria-label="Weitere Fälle"><a href="../../monita/EULER-15/">← EULER-15</a><a href="../../monita/#f-seitentext">Alle Fälle: Seitentext</a><a href="../../monita/EULER-25/">EULER-25 →</a></nav>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><p>Opera Bernoulli Euler</p><p>Gerd Graßhoff, Humboldt-Universität zu Berlin, Forschungsinstitut des Deutschen Museums. Die Opera omnia Leonhard Eulers sind Teil der digitalen Plattform Opera Bernoulli Euler (<a href="https://famulus.lettre.ai/euler/">famulus.lettre.ai/euler</a>); die Projektleitung hat Gerd Graßhoff.</p></div>
+      <div><p><a href="../../data/manifest.json">Datenmanifest</a> · Stand 29. November 2026</p></div>
+    </div>
+    <div class="wrap"><div class="sibs"><span>Weitere Projekte:</span> <span class="sib-row"><a href="../../../kepler/">Kepler</a><a href="../../../brahe/">Brahe</a><a href="../../../kopernikus/">Kopernikus</a><a href="../../../hevelius/">Hevelius</a><a href="../../../babylon/">Babylonische Astronomie</a><a href="../../../sonnenuhren/">Ancient Sundials</a><a href="../../../kausalitaet/">Kausalität</a><a href="../../../medieval/">Mittelalterliche Handschriften</a><a href="../../../physics20c/">Physik 20. Jh.</a><a href="../../../arxiv/">Publikationen</a><a href="../../../elucidation/">Elucidation</a><a href="../../../famulus/">Famulus</a><a href="https://famulus.lettre.ai/karman/">Kármán-Nachlass</a><a href="../../../karman-schau/">karman-schau</a><a href="../../../karman-vortrag/">karman-vortrag</a><a href="../../../kirch/">Kirch Collection</a><a href="../../../tractatus-typoskripte/">Tractatus-Typoskripte</a><a href="../../../uebersicht/">Übersicht</a><a href="../../../wittgenstein-mechanik/">Wittgenstein und die Mechanik</a></span></div></div>
+  </footer>
+
+  <script src="../../assets/vendor/d3.v7.min.js?v=20261129120852"></script>
+  <script src="../../data/bundle.js?v=20261129120852"></script>
+  <script src="../../assets/js/charts.js?v=20261129120852"></script>
+  <script src="../../assets/js/guide.js?v=20261129120852"></script>
+  <script src="../../assets/js/guide-player.js?v=20261129120852"></script>
+  <script src="../../assets/js/monita-scenes.js?v=20261129120852"></script>
+  <script src="../../assets/js/scrolly.js?v=20261129120852"></script>
+<!-- famulus:publisher:start -->
+<p class="famulus-publisher" style="max-width:46rem;margin:2.5rem auto 1.5rem;padding:.7rem 16px 0;border-top:2px solid #c8a22a;font:13px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;opacity:.8">Herausgegeben von der OpenScienceTechnology GmbH · <a style="color:inherit" href="/impressum/">Impressum</a> · <a style="color:inherit" href="/datenschutz/">Datenschutz</a> · <a style="color:inherit" href="/certificate/1.0/regeln/">Zertifikat und Regeln</a></p>
+<img class="famulus-publisher" src="https://vg05.met.vgwort.de/na/5b2579fdf4a14379b39449cb0ecc22b8" width="1" height="1" alt="" loading="eager" referrerpolicy="no-referrer-when-downgrade" style="position:absolute">
+<script>(function(){try{var C="https://lettre.ngrok.dev/famulus-counter/api/hit",L=C.replace(/hit$/,'leave'),q=new URLSearchParams(location.search),v=Math.random().toString(36).slice(2,12),u=location.pathname;function S(a,b){navigator.sendBeacon?navigator.sendBeacon(a,b):fetch(a,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}S(C,JSON.stringify({u:u,r:document.referrer,m:"5b2579fdf4a14379b39449cb0ecc22b8",v:v,c:q.get('c')||q.get('utm_campaign')||''}));var a=0,t=document.visibilityState=='visible'?Date.now():0,s=0,x='',g='',k='';function sc(){var h=document.documentElement;s=Math.max(s,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(h.scrollHeight,1)*100)))}addEventListener('scroll',sc,{passive:true});addEventListener('load',sc);sc();document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('a[href]');if(l&&/^https?:$/.test(l.protocol)){var i=l.host==location.host;x=i?'in':'out';g=i?l.pathname+l.hash:l.host;k=(l.getAttribute('aria-label')||l.textContent||'').replace(/\s+/g,' ').trim().slice(0,80);B()}},true);function B(){S(L,JSON.stringify({u:u,v:v,d:Math.round((a+(t?Date.now()-t:0))/1000),s:s,x:x,t:g,k:k}))}function F(){if(t){a+=Date.now()-t;t=0}B()}document.addEventListener('visibilitychange',function(){document.visibilityState=='hidden'?F():t=Date.now()});addEventListener('pagehide',function(){if(t)F()})}catch(e){}})();</script>
+<noscript><img src="https://lettre.ngrok.dev/famulus-counter/api/hit.gif?u=/euler/monita/EULER-22/&amp;m=5b2579fdf4a14379b39449cb0ecc22b8" width="1" height="1" alt=""></noscript>
+<!-- famulus:publisher:end -->
+</body>
+</html>

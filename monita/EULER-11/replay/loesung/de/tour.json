@@ -1,0 +1,127 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-11: so ist es gelöst",
+ "lead": "Drei Seitenzählungen nebeneinander",
+ "monitum": "EULER-11",
+ "zweck": "loesung",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-11 · gemeldet am 24. 11. 2026",
+    "title": "Drei Seitenzählungen nebeneinander",
+    "lines": [
+     "Für Brief Nr. 51 nannte das Inhaltsverzeichnis „S. 198–201“ (Positionen im Scan); gedruckt sind es S. 189–192. Der Link mit p=198 öffnet S. 189, der Zähler im Viewer zeigte 197."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "vorher",
+   "kind": "scene",
+   "scene": "monitaVorher",
+   "scene_data": {
+    "kicker": "Vorher · EULER-11",
+    "frage": "Seitenangabe von Brief Nr. 51 im Inhaltsverzeichnis",
+    "vorher": "S. 198–201",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "card": {
+    "title": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Seitenangabe von Brief Nr. 51 im Inhaltsverzeichnis: dort steht S. 189.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.0,
+    0.535,
+    0.2492,
+    0.07
+   ],
+   "zoom": 1.5,
+   "chrome": true,
+   "hold": 7,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+  },
+  {
+   "id": "tests",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-11",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "7",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "3",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "7 / 7",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Das Inhaltsverzeichnis nennt die Druckseite, wo der Speicher sie führt, sonst ausdrücklich „Scan N“.",
+     "Zähler und Link zählen gleich (ab 1).",
+     "Die Druckseite eines Scans ist die Zahl seines Kolumnentitels oder Seitenfußes nur dort, wo die Zahlen mit den Scans laufen (mindestens 3 Seiten …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "7 von 7 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

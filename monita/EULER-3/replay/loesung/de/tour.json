@@ -1,0 +1,172 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:45",
+ "title": "EULER-3: so ist es gelöst",
+ "lead": "Frage bei geöffneter Seite wird als Frage an den ganzen Bestand gelesen",
+ "monitum": "EULER-3",
+ "zweck": "loesung",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-3 · gemeldet am 24. 11. 2026",
+    "title": "Frage bei geöffneter Seite wird als Frage an den ganzen Bestand gelesen",
+    "lines": [
+     "Bei geöffneter erster Seite eines Briefs (IVA 4, Nr. 51, S. 189) ging die Frage nach Datum und Ort dieses Briefs an den ganzen Bestand und fand nichts. Was der Leser vor sich hatte, wurde nie gelesen."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "vorher",
+   "kind": "scene",
+   "scene": "monitaVorher",
+   "scene_data": {
+    "kicker": "Vorher · EULER-3",
+    "frage": "On which date did Goldbach write to Euler that every number greater than 2 is a sum of three primes, and from where?",
+    "vorher": "No document satisfies the question with recorded values.",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "card": {
+    "title": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Die Seite, die der Leser geöffnet hat: Scan 198.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.6254,
+    0.06,
+    0.3746,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 4,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+  },
+  {
+   "id": "frage",
+   "frame": "frames/02.webp",
+   "pre": null,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: On which date did Goldbach write to Euler that every number greater than 2 is a sum of three primes, and …",
+   "key": [],
+   "target": [
+    0.9781,
+    0.7103,
+    0.0219,
+    0.0913
+   ],
+   "clicks": 1,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 5,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198&bedeutung=1"
+  },
+  {
+   "id": "antwort",
+   "frame": "frames/03.webp",
+   "pre": null,
+   "caption": "Die Antwort heute: sie nennt Moscow, June 7th, 1742.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198&bedeutung=1"
+  },
+  {
+   "id": "tests",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-3",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "1",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 1",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Neue Stufe „offene Einheit zuerst“: Mit geöffneter Seite wird zuerst der ganze Brief gelesen, zu dem die Seite gehört (alle Seiten, samt Übersetzung …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "1 von 1 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "monitum": "EULER-8",
+ "zweck": "allgemein",
+ "instanz": "EULER-8.7",
+ "stand": "geprueft",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:48",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-8",
+    "fall": "Falsche Verneinung: „No earlier scholar is named“ auf einer Seite, die Jacob Bernoulli nennt",
+    "regel": "Eine Verneinung braucht die ganze einschlägige Evidenz und eine zweite, unabhängige Prüfung; sonst wird nicht verneint.",
+    "regel_nr": "Prüfgrundsatz K5",
+    "t_regel": "Die Regel",
+    "schutz": "7 Testinstanzen halten den Fall fest. 7 von 7 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Eine Verneinung braucht die ganze einschlägige Evidenz und eine zweite, unabhängige Prüfung; sonst wird nicht verneint."
+  },
+  {
+   "id": "a-seite",
+   "do": [
+    {
+     "open": "http://127.0.0.1:5001/euler-opera/eulerOO/978-3-7643-1450-7?p=151"
+    },
+    {
+     "wait": "document.querySelector('#textContainer') && document.querySelector('#textContainer').innerText.length > 100"
+    },
+    {
+     "settle": true
+    }
+   ],
+   "focus": ".text-panel",
+   "hold": 4,
+   "caption": "Dieselbe Regel an einer anderen Anfrage: Die Seite, die der Leser geöffnet hat: Scan 151."
+  },
+  {
+   "id": "a-frage",
+   "do": [
+    {
+     "key": "Escape"
+    },
+    {
+     "click": "#fm-reiter .fm-tab[data-tab=anfrage]"
+    },
+    {
+     "wait": "!!document.querySelector('.bd-an-eingabe textarea, .bd-an-eingabe input')"
+    },
+    {
+     "click": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "type": "Which earlier scholar does Euler say already suspected that the impacts of a pendulum cannot drive a ship forward, and what error does Euler attribute to him?"
+    },
+    {
+     "sleep": 0.4
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 5,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: Which earlier scholar does Euler say already suspected that the impacts of a pendulum cannot drive a ship …"
+  },
+  {
+   "id": "a-antwort",
+   "do": [
+    {
+     "enter": ".bd-an-eingabe textarea, .bd-an-eingabe input"
+    },
+    {
+     "wait": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a && [...a.querySelectorAll('.bd-stufe-titel')].some(e=>/Antwort|Answer/.test(e.textContent)) && a.innerText.length > 40 && ![...a.querySelectorAll('.bd-fortschritt')].some(e=>e.offsetParent!==null)})()"
+    },
+    {
+     "settle": true
+    },
+    {
+     "js": "(()=>{const t=[...document.querySelectorAll('.bd-an-ausgabe .bd-stufe-titel')].find(e=>/Antwort|Answer/.test(e.textContent)); if(t) t.scrollIntoView({block:'start'}); return true})()"
+    },
+    {
+     "sleep": 0.8
+    }
+   ],
+   "focus": "#bd-column",
+   "hold": 8,
+   "timeout": 300,
+   "caption": "Die Antwort heute: sie nennt there is nothing on the open page, rest of the holding.",
+   "pruefe": {
+    "text": "(()=>{const a=document.querySelector('.bd-an-ausgabe');return a?a.innerText:''})()",
+    "enthaelt": [
+     "there is nothing on the open page",
+     "rest of the holding"
+    ],
+    "enthaelt_nicht": [
+     "No earlier scholar"
+    ]
+   }
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-8",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "7",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "2",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "7 / 7",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-3, EULER-4, EULER-5, EULER-10, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "7 von 7 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

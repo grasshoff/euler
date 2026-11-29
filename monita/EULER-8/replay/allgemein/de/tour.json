@@ -1,0 +1,151 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:48",
+ "title": "EULER-8: das allgemeine Problem",
+ "lead": "Eine Verneinung braucht die ganze einschlägige Evidenz und eine zweite, unabhängige Prüfung; sonst wird nicht verneint.",
+ "monitum": "EULER-8",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-8",
+    "fall": "Falsche Verneinung: „No earlier scholar is named“ auf einer Seite, die Jacob Bernoulli nennt",
+    "regel": "Eine Verneinung braucht die ganze einschlägige Evidenz und eine zweite, unabhängige Prüfung; sonst wird nicht verneint.",
+    "regel_nr": "Prüfgrundsatz K5",
+    "t_regel": "Die Regel",
+    "schutz": "7 Testinstanzen halten den Fall fest. 7 von 7 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Eine Verneinung braucht die ganze einschlägige Evidenz und eine zweite, unabhängige Prüfung; sonst wird nicht verneint."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Eine Verneinung braucht die ganze einschlägige Evidenz und eine zweite, unabhängige Prüfung; sonst wird nicht verneint.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "a-seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Dieselbe Regel an einer anderen Anfrage: Die Seite, die der Leser geöffnet hat: Scan 151.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.5004,
+    0.06,
+    0.4996,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 4,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=151"
+  },
+  {
+   "id": "a-frage",
+   "frame": "frames/02.webp",
+   "pre": null,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: Which earlier scholar does Euler say already suspected that the impacts of a pendulum cannot drive a ship …",
+   "key": [],
+   "target": [
+    0.9667,
+    0.7241,
+    0.0333,
+    0.0913
+   ],
+   "clicks": 1,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 5,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=151&bedeutung=1"
+  },
+  {
+   "id": "a-antwort",
+   "frame": "frames/03.webp",
+   "pre": null,
+   "caption": "Die Antwort heute: sie nennt there is nothing on the open page, rest of the holding.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/eulerOO/978-3-7643-1450-7?p=151&bedeutung=1"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-8",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "7",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "2",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "7 / 7",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-3, EULER-4, EULER-5, EULER-10, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "7 von 7 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

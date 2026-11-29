@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-6",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:46",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-6",
+    "fall": "Antwort nur, wenn genau die Seite mit dem Satz geöffnet ist",
+    "regel": "Die Einheit einer Frage ist die Einheit des Texts (Brief, Abschnitt), nicht die Seite des Scans.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "1 Testinstanzen halten den Fall fest. 1 von 1 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Die Einheit einer Frage ist die Einheit des Texts (Brief, Abschnitt), nicht die Seite des Scans."
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-6",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "1",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 1",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Bisher der einzige Fall dieser Art.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "1 von 1 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

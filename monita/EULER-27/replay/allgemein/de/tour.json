@@ -1,0 +1,83 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-27: das allgemeine Problem",
+ "lead": "Eine Angabe aus einer Normdatei ist ein Zeugnis wie jedes andere; sie wird gegen die übrigen Angaben über dasselbe Einzelding geprüft, bevor sie gezeigt wird.",
+ "monitum": "EULER-27",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-27",
+    "fall": "Anstellung an einer Einrichtung, die erst nach dem Tod der Person gegründet wurde",
+    "regel": "Eine Angabe aus einer Normdatei ist ein Zeugnis wie jedes andere; sie wird gegen die übrigen Angaben über dasselbe Einzelding geprüft, bevor sie gezeigt wird.",
+    "regel_nr": "Prüfgrundsatz K4",
+    "t_regel": "Die Regel",
+    "schutz": "1 Testinstanzen halten den Fall fest. 0 von 1 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Eine Angabe aus einer Normdatei ist ein Zeugnis wie jedes andere; sie wird gegen die übrigen Angaben über dasselbe Einzelding geprüft, bevor sie gezeigt wird."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Eine Angabe aus einer Normdatei ist ein Zeugnis wie jedes andere; sie wird gegen die übrigen Angaben über dasselbe Einzelding geprüft, bevor sie gezeigt wird.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-27",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "1",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "0",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "0 / 1",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-5, EULER-8, EULER-10, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "0 von 1 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

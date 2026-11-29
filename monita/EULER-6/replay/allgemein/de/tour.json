@@ -1,0 +1,83 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:46",
+ "title": "EULER-6: das allgemeine Problem",
+ "lead": "Die Einheit einer Frage ist die Einheit des Texts (Brief, Abschnitt), nicht die Seite des Scans.",
+ "monitum": "EULER-6",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-6",
+    "fall": "Antwort nur, wenn genau die Seite mit dem Satz geöffnet ist",
+    "regel": "Die Einheit einer Frage ist die Einheit des Texts (Brief, Abschnitt), nicht die Seite des Scans.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "1 Testinstanzen halten den Fall fest. 1 von 1 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Die Einheit einer Frage ist die Einheit des Texts (Brief, Abschnitt), nicht die Seite des Scans."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Die Einheit einer Frage ist die Einheit des Texts (Brief, Abschnitt), nicht die Seite des Scans.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-6",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "1",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 1",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Bisher der einzige Fall dieser Art.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "1 von 1 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

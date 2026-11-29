@@ -1,0 +1,83 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-23: das allgemeine Problem",
+ "lead": "Ein Werkzeug, das Seiten umschreibt, vergleicht den Text vor dem Einlesen mit dem Text nach dem Schreiben – nie die eingelesene Seite mit sich selbst. Ein nachsichtiger Parser ist kein Leser für …",
+ "monitum": "EULER-23",
+ "zweck": "allgemein",
+ "steps": [
+  {
+   "id": "regel",
+   "kind": "scene",
+   "scene": "monitaRegel",
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-23",
+    "fall": "Zweite Kopie von IVA 4: „&c.“ und „&“ fehlten an 395 Stellen",
+    "regel": "Ein Werkzeug, das Seiten umschreibt, vergleicht den Text vor dem Einlesen mit dem Text nach dem Schreiben – nie die eingelesene Seite mit sich selbst. Ein nachsichtiger Parser ist kein Leser für Bestandsdaten.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "3 Testinstanzen halten den Fall fest. 2 von 3 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "card": {
+    "title": "Ein Werkzeug, das Seiten umschreibt, vergleicht den Text vor dem Einlesen mit dem Text nach dem Schreiben – nie die eingelesene Seite mit sich selbst. Ein nachsichtiger …"
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Ein Werkzeug, das Seiten umschreibt, vergleicht den Text vor dem Einlesen mit dem Text nach dem Schreiben – nie die eingelesene Seite mit sich selbst. Ein nachsichtiger …",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 13,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "schutz",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-23",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "3",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "2",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 3",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-9, EULER-10, EULER-16.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "2 von 3 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

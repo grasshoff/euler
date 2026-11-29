@@ -1,0 +1,48 @@
+{
+ "monitum": "EULER-5",
+ "zweck": "loesung",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:45",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "card": {
+    "kicker": "Monitum EULER-5 · gemeldet am 24. 11. 2026",
+    "title": "Auswertung meldet „erfüllt“ ohne einen einzigen Beleg",
+    "lines": [
+     "Mit null Belegen meldete die Auswertung „every answerable aspect has a grounded statement: met“."
+    ]
+   },
+   "hold": 9,
+   "caption": "Mit null Belegen meldete die Auswertung „every answerable aspect has a grounded statement: met“."
+  },
+  {
+   "id": "tests",
+   "card": {
+    "kicker": "Monitum EULER-5",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Ein Aspekt gilt nur als beantwortet, wenn eine Aussage auf Evidenz ruht (Stelle, Einheit, Träger); Zeilen der Vorlage und Zahlen des Laufs zählen …"
+    ]
+   },
+   "hold": 8,
+   "caption": "2 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

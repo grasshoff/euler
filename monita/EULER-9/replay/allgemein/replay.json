@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-9",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:52",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-9",
+    "fall": "Vorige Frage wird ungefragt übernommen, auch in einem neuen Tab",
+    "regel": "Kein Gedächtnis ohne ausdrücklichen Anschluss; was aus einem früheren Schritt übernommen wird, steht sichtbar in der Antwort.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "2 Testinstanzen halten den Fall fest. 2 von 2 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Kein Gedächtnis ohne ausdrücklichen Anschluss; was aus einem früheren Schritt übernommen wird, steht sichtbar in der Antwort."
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-9",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "2",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 2",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-17, EULER-18, EULER-19, EULER-21, EULER-23.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "2 von 2 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

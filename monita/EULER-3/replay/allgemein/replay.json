@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-3",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:45",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-3",
+    "fall": "Frage bei geöffneter Seite wird als Frage an den ganzen Bestand gelesen",
+    "regel": "Was der Leser geöffnet hat, wird vor jeder Suche im Bestand vollständig gelesen; den Umfang legt nicht allein ein Modell fest.",
+    "regel_nr": "Prüfgrundsatz A-E1",
+    "t_regel": "Die Regel",
+    "schutz": "1 Testinstanzen halten den Fall fest. 1 von 1 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Was der Leser geöffnet hat, wird vor jeder Suche im Bestand vollständig gelesen; den Umfang legt nicht allein ein Modell fest."
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-3",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "1",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 1",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-8.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "1 von 1 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

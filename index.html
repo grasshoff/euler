@@ -10,8 +10,8 @@
   <meta property="og:description" content="Portal zu den digitalisierten Opera omnia Leonhard Eulers, zum Eneström-Verzeichnis und zum Briefwechsel der Reihe IVA in der PDAI.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/fonts.css?v=20261108125417">
-  <link rel="stylesheet" href="assets/landing.css?v=20261108125417">
+  <link rel="stylesheet" href="assets/fonts.css?v=20261129120852">
+  <link rel="stylesheet" href="assets/landing.css?v=20261129120852">
 <!-- famulus:publisher:start -->
 <meta name="referrer" content="no-referrer-when-downgrade">
 <meta name="publisher" content="OpenScienceTechnology GmbH">
@@ -30,6 +30,7 @@
         <a href="bestand/">Bestand</a>
         <a href="briefe/">Briefe</a>
         <a href="luecken/">Lücken</a>
+        <a href="monita/">Monita</a>
         <a href="download/">Download</a>
         <a href="#galerie">Blätter</a>
         <a href="#quellen">Quellen</a>
@@ -56,7 +57,7 @@
           <input type="hidden" name="bedeutung" value="1"><button type="submit">Fragen</button></div>
           <p class="ask-hint">Famulus liest die Frage, bestimmt den Evidenzraum und antwortet mit Belegen – in der Spalte „Anfrage“ des Viewers.</p>
         </form>
-        <section class="iss-card" data-issues-card data-collection="euler" data-kuerzel="EULER" data-issues-api="https://lettre.ngrok.dev/famulus-issues/api" data-snapshot="data/issues.json" data-nav="luecken/#issues" aria-labelledby="iss-t-euler">
+        <section class="iss-card" data-issues-card data-collection="euler" data-kuerzel="EULER" data-issues-api="https://lettre.ngrok.dev/famulus-issues/api" data-snapshot="data/issues.json" data-nav="luecken/#issues" data-monita="monita/" data-monita-liste="data/monita.json" aria-labelledby="iss-t-euler">
           <div class="iss-kopf"><span class="iss-symbol" aria-hidden="true">!</span>
             <div><h2 id="iss-t-euler">Ein Problem gefunden?</h2><p>Beschreiben Sie, was fehlt oder nicht stimmt. Famulus prüft mit einem Sprachmodell, ob es schon bekannt ist, und nimmt es sonst auf.</p></div></div>
           <form class="iss-form" novalidate>
@@ -69,7 +70,7 @@
         </section>
       </section>
 
-      <div class="gp gp-nur-vollbild" data-guide="tour" data-autostart="false" data-base="guide/" data-v="20261108125417" data-open="https://famulus.lettre.ai/euler/eulerOO/978-3-0348-0892-7?p=2" data-all="lesen/"></div>
+      <div class="gp gp-nur-vollbild" data-guide="tour" data-autostart="false" data-base="guide/" data-v="20261129120852" data-open="https://famulus.lettre.ai/euler/eulerOO/978-3-0348-0892-7?p=2" data-all="lesen/"></div>
       <section class="portals" aria-label="Einstiege">
 <article class="portal lead-card" id="bestand">
 <p class="mark">Erzählung</p>
@@ -101,6 +102,12 @@
 <h2>Lücken, Fehler, falsche Referenzen</h2>
 <p>Was im Bestand fehlt, falsch ist oder auf das Falsche zeigt, steht offen in einer Liste mit Beleg, Aufgabe und Frist. 7.100 Seiten der Opera omnia warten noch auf ihre Transkription, 25.655 sind aus den Eneström-Dokumenten übernommen. Offen sind 9 Aufgaben: 1 in Arbeit, 5 mit Frist geplant, 3 zur Entscheidung. Jeder Befund wird allgemein behoben, nicht im Einzelfall.</p>
 <p class="go-row"><a class="go" href="luecken/">Liste lesen</a></p>
+</article>
+<article class="portal wide" id="monita">
+<p class="mark">Monita</p>
+<h2>Gemeldet, behoben, geprüft</h2>
+<p>Jeder Mangel, den Leser melden, wird ein dokumentierter Fall: was gemeldet wurde, die Ursache, die Korrektur und die Tests davor und danach. 32 Fälle sind aufgenommen, 8 davon gelöst; 80 von 87 Testinstanzen bestehen. Zu jedem Fall steht, welches allgemeine Problem dahinter liegt und wie es für ähnliche Anfragen behoben ist.</p>
+<p class="go-row"><a class="go" href="monita/">Monita ansehen</a></p>
 </article>
 <article class="portal" id="edition">
 <p class="mark">Digitale Edition</p>
@@ -136,26 +143,23 @@
         </div>
       </section>
     </div>
-  <!-- famulus:lettre:start -->
-<section class="band" id="famulus-lettre" aria-labelledby="famulus-lettre-t" lang="en" style="display:block"><h2 id="famulus-lettre-t">Famulus Expertise Euler</h2><p class="section-lead">Studies and reconstructions from this edition, published as numbered issues.</p><ul style="list-style:none;padding:0;margin:1rem 0;max-width:52rem"><li style="margin:.5rem 0;padding:.7rem .9rem;border-left:3px solid #c8a22a;background:rgba(255,253,249,.7)"><span style="font:700 12px/1.3 -apple-system,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8c6d2a">No. 1 · 10 November 2026</span><br><a href="https://famulus.lettre.ai/euler/lettre/1/">Euler&#x27;s Argument for the Tide-Raising Force, Reconstructed: One Segment of a Source, Passage by Passage, beside Its Formal Reconstruction</a></li></ul><p><a href="https://famulus.lettre.ai/euler/lettre/">All issues of the series</a></p></section>
-<!-- famulus:lettre:end -->
-</main>
+  </main>
 
   <footer>
     <div class="wrap">
       <div><p>Opera Bernoulli Euler</p><p>Gerd Graßhoff, Humboldt-Universität zu Berlin, Forschungsinstitut des Deutschen Museums. Die Opera omnia Leonhard Eulers sind Teil der digitalen Plattform Opera Bernoulli Euler (<a href="https://famulus.lettre.ai/euler/">famulus.lettre.ai/euler</a>); die Projektleitung hat Gerd Graßhoff.</p></div>
-      <div><p><a href="data/manifest.json">Datenmanifest</a> · Stand 8. November 2026</p></div>
+      <div><p><a href="data/manifest.json">Datenmanifest</a> · Stand 29. November 2026</p></div>
     </div>
-    <div class="wrap"></div>
+    <div class="wrap"><div class="sibs"><span>Weitere Projekte:</span> <span class="sib-row"><a href="../kepler/">Kepler</a><a href="../brahe/">Brahe</a><a href="../kopernikus/">Kopernikus</a><a href="../hevelius/">Hevelius</a><a href="../babylon/">Babylonische Astronomie</a><a href="../sonnenuhren/">Ancient Sundials</a><a href="../kausalitaet/">Kausalität</a><a href="../medieval/">Mittelalterliche Handschriften</a><a href="../physics20c/">Physik 20. Jh.</a><a href="../arxiv/">Publikationen</a><a href="../elucidation/">Elucidation</a><a href="../famulus/">Famulus</a><a href="https://famulus.lettre.ai/karman/">Kármán-Nachlass</a><a href="../karman-schau/">karman-schau</a><a href="../karman-vortrag/">karman-vortrag</a><a href="../kirch/">Kirch Collection</a><a href="../tractatus-typoskripte/">Tractatus-Typoskripte</a><a href="../uebersicht/">Übersicht</a><a href="../wittgenstein-mechanik/">Wittgenstein und die Mechanik</a></span></div></div>
   </footer>
 
-  <script src="assets/vendor/d3.v7.min.js?v=20261108125417"></script>
-  <script src="data/bundle.js?v=20261108125417"></script>
-  <script src="assets/js/charts.js?v=20261108125417"></script>
-  <script src="assets/js/guide.js?v=20261108125417"></script>
-  <script src="assets/js/guide-player.js?v=20261108125417"></script>
-  <script src="assets/js/issues.js?v=20261108125417"></script>
-  <script src="assets/js/scrolly.js?v=20261108125417"></script>
+  <script src="assets/vendor/d3.v7.min.js?v=20261129120852"></script>
+  <script src="data/bundle.js?v=20261129120852"></script>
+  <script src="assets/js/charts.js?v=20261129120852"></script>
+  <script src="assets/js/guide.js?v=20261129120852"></script>
+  <script src="assets/js/guide-player.js?v=20261129120852"></script>
+  <script src="assets/js/issues.js?v=20261129120852"></script>
+  <script src="assets/js/scrolly.js?v=20261129120852"></script>
 <!-- famulus:publisher:start -->
 <p class="famulus-publisher" style="max-width:46rem;margin:2.5rem auto 1.5rem;padding:.7rem 16px 0;border-top:2px solid #c8a22a;font:13px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;opacity:.8">Herausgegeben von der OpenScienceTechnology GmbH · <a style="color:inherit" href="/impressum/">Impressum</a> · <a style="color:inherit" href="/datenschutz/">Datenschutz</a> · <a style="color:inherit" href="/certificate/1.0/regeln/">Zertifikat und Regeln</a></p>
 <img class="famulus-publisher" src="https://vg05.met.vgwort.de/na/a2e5c7c1422849ec82d746abb4af2531" width="1" height="1" alt="" loading="eager" referrerpolicy="no-referrer-when-downgrade" style="position:absolute">

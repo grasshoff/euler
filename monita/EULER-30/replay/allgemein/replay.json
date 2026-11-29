@@ -1,0 +1,87 @@
+{
+ "monitum": "EULER-30",
+ "zweck": "allgemein",
+ "instanz": "EULER-10.3",
+ "stand": "geprueft",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:50",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-30",
+    "fall": "17 Briefe von IVA 4 stehen doppelt im Briefregister (der Abgleich mit dem Verzeichnis verfehlt Daten alten Stils)",
+    "regel": "Wo eine Quelle selbst auf die andere verweist, gilt ihr Verweis vor jedem erschlossenen Abgleich.",
+    "regel_nr": "Prüfgrundsatz K3",
+    "t_regel": "Die Regel",
+    "schutz": "4 Testinstanzen halten den Fall fest. 4 von 4 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Wo eine Quelle selbst auf die andere verweist, gilt ihr Verweis vor jedem erschlossenen Abgleich."
+  },
+  {
+   "id": "a-seite",
+   "do": [
+    {
+     "open": "http://127.0.0.1:5001/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+    },
+    {
+     "wait": "document.querySelector('#textContainer') && document.querySelector('#textContainer').innerText.length > 100"
+    },
+    {
+     "wait": "!!document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\")"
+    },
+    {
+     "settle": true
+    },
+    {
+     "js": "(()=>{const e=document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\"); if(e) e.scrollIntoView({block:'center'}); return true})()"
+    },
+    {
+     "sleep": 0.6
+    }
+   ],
+   "focus": "#fm-nav li.fm-nav-k[aria-current]",
+   "zoom": 1.5,
+   "hold": 7,
+   "caption": "Dieselbe Regel an einer anderen Anfrage (aus EULER-10): Eintrag von Brief Nr. 51 im Inhaltsverzeichnis: dort steht Moscow.",
+   "pruefe": {
+    "text": "(()=>{const e=document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\");return e?e.innerText:''})()",
+    "enthaelt": [
+     "Moscow"
+    ],
+    "enthaelt_nicht": [
+     "Berlin"
+    ]
+   }
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-30",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "4",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "2",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "4 / 4",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-8, EULER-10, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "4 von 4 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

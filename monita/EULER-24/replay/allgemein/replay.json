@@ -1,0 +1,51 @@
+{
+ "monitum": "EULER-24",
+ "zweck": "allgemein",
+ "instanz": null,
+ "stand": "ohne_bild",
+ "grund": null,
+ "aufgenommen": "2026-11-29 10:49",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-24",
+    "fall": "Leseanweisung der Opera omnia: Hinweise je Lesemodell werden gestempelt, aber nicht gesendet",
+    "regel": "Ein Vermerk über ein Verfahren gibt wieder, was geschehen ist, nicht was vorgesehen war. Er wird aus dem Ergebnis gebildet (dem gesendeten Wortlaut), nicht aus den Zutaten (den vorhandenen Dateien).",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "3 Testinstanzen halten den Fall fest. 2 von 3 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Ein Vermerk über ein Verfahren gibt wieder, was geschehen ist, nicht was vorgesehen war. Er wird aus dem Ergebnis gebildet (dem gesendeten Wortlaut), nicht aus den …"
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-24",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "3",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "2 / 3",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-9, EULER-12, EULER-13, EULER-14, EULER-15.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "2 von 3 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

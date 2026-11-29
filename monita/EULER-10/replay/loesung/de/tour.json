@@ -1,0 +1,127 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:49",
+ "title": "EULER-10: so ist es gelöst",
+ "lead": "Falscher Absendeort im Briefverzeichnis von IVA 4 (Nr. 51: Berlin statt Moskau)",
+ "monitum": "EULER-10",
+ "zweck": "loesung",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-10 · gemeldet am 24. 11. 2026",
+    "title": "Falscher Absendeort im Briefverzeichnis von IVA 4 (Nr. 51: Berlin statt Moskau)",
+    "lines": [
+     "Im Inhaltsverzeichnis stand Brief Nr. 51 mit „Berlin“; der Druck sagt „Moscow, (May 27th) June 7th, 1742“. Insgesamt wichen 132 der 196 Brieforte des Bands ab; 21 der 94 Briefe Goldbachs trugen „Berlin“, obwohl Goldbach in Russland lebte."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "vorher",
+   "kind": "scene",
+   "scene": "monitaVorher",
+   "scene_data": {
+    "kicker": "Vorher · EULER-10",
+    "frage": "Eintrag von Brief Nr. 51 im Inhaltsverzeichnis",
+    "vorher": "Nr. 51 … Berlin … S. 198–201",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "card": {
+    "title": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Eintrag von Brief Nr. 51 im Inhaltsverzeichnis: dort steht Moscow.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.0,
+    0.535,
+    0.2492,
+    0.07
+   ],
+   "zoom": 1.5,
+   "chrome": true,
+   "hold": 7,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+  },
+  {
+   "id": "tests",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-10",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "10",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "7",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "10 / 10",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Der Ort wird nur aus dem eigenen Kopf des Briefs gelesen („Nr. X an Y, Ort, Datum“).",
+     "Briefverzeichnis neu gebaut, 132 Orte berichtigt (Petersburg 87, Berlin 79, Moskau 25, ohne Ort 5); kein Brief Goldbachs trägt mehr „Berlin“. In der …",
+     "Prüfregel K3.1: Ein Absendeort gilt nur, wenn ihn unabhängige Quellen tragen (Briefkopf, Synopse, Briefverzeichnis). Übereinstimmung bei 176 statt …"
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "10 von 10 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}

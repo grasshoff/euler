@@ -1,0 +1,87 @@
+{
+ "monitum": "EULER-11",
+ "zweck": "allgemein",
+ "instanz": "EULER-11.6",
+ "stand": "verfehlt",
+ "grund": "a-seite: auf dem Bildschirm fehlt ['S. ', 'steht da: Scan']",
+ "aufgenommen": "2026-11-29 10:49",
+ "steps": [
+  {
+   "id": "regel",
+   "scene": "monitaRegel",
+   "hold": 13,
+   "scene_data": {
+    "kicker": "Das allgemeine Problem · EULER-11",
+    "fall": "Drei Seitenzählungen nebeneinander",
+    "regel": "Eine Zahl trägt immer ihre Zählung im Namen (Druckseite oder Scan); zwei Zählungen erscheinen nie unter derselben Abkürzung.",
+    "regel_nr": "",
+    "t_regel": "Die Regel",
+    "schutz": "7 Testinstanzen halten den Fall fest. 7 von 7 bestehen im letzten Lauf. Jede spätere Änderung muss sie bestehen."
+   },
+   "caption": "Eine Zahl trägt immer ihre Zählung im Namen (Druckseite oder Scan); zwei Zählungen erscheinen nie unter derselben Abkürzung."
+  },
+  {
+   "id": "a-seite",
+   "do": [
+    {
+     "open": "http://127.0.0.1:5001/euler-opera/eulerOO/978-3-7643-1450-7?p=200"
+    },
+    {
+     "wait": "document.querySelector('#textContainer') && document.querySelector('#textContainer').innerText.length > 100"
+    },
+    {
+     "wait": "!!document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\")"
+    },
+    {
+     "settle": true
+    },
+    {
+     "js": "(()=>{const e=document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\"); if(e) e.scrollIntoView({block:'center'}); return true})()"
+    },
+    {
+     "sleep": 0.6
+    }
+   ],
+   "focus": "#fm-nav li.fm-nav-k[aria-current]",
+   "zoom": 1.5,
+   "hold": 7,
+   "caption": "Dieselbe Regel an einer anderen Anfrage: Seitenangabe eines Abschnitts in einem Werkband: dort steht S. .",
+   "pruefe": {
+    "text": "(()=>{const e=document.querySelector(\"#fm-nav li.fm-nav-k[aria-current]\");return e?e.innerText:''})()",
+    "enthaelt": [
+     "S. "
+    ],
+    "enthaelt_nicht": [
+     "Scan"
+    ]
+   }
+  },
+  {
+   "id": "schutz",
+   "card": {
+    "kicker": "Monitum EULER-11",
+    "title": "Für ähnliche Anfragen",
+    "figures": [
+     {
+      "v": "7",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "3",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "7 / 7",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Verwandte Fälle mit derselben Ursache oder Regel: EULER-4, EULER-16, EULER-22.",
+     "Die Testinstanzen laufen bei jeder Änderung erneut."
+    ]
+   },
+   "hold": 8,
+   "caption": "7 von 7 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen."
+  }
+ ]
+}

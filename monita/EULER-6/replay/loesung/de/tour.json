@@ -1,0 +1,172 @@
+{
+ "slug": "euler",
+ "lang": "de",
+ "viewport": [
+  1280,
+  800
+ ],
+ "captured": "2026-11-29 10:46",
+ "title": "EULER-6: so ist es gelöst",
+ "lead": "Antwort nur, wenn genau die Seite mit dem Satz geöffnet ist",
+ "monitum": "EULER-6",
+ "zweck": "loesung",
+ "steps": [
+  {
+   "id": "gemeldet",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-6 · gemeldet am 24. 11. 2026",
+    "title": "Antwort nur, wenn genau die Seite mit dem Satz geöffnet ist",
+    "lines": [
+     "Die Frage, was Goldbach in diesem Brief vermutet, wurde auf der ersten Briefseite (S. 189) nicht beantwortet, erst auf S. 190, wo der Satz steht."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Hinweis eines Lesers vom 24. 11. 2026.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "vorher",
+   "kind": "scene",
+   "scene": "monitaVorher",
+   "scene_data": {
+    "kicker": "Vorher · EULER-6",
+    "frage": "What does Goldbach conjecture in this letter about every number greater than 2?",
+    "vorher": "Scope: the open page. No document satisfies the question with recorded values.",
+    "am": "So stand es am 24. 11. 2026"
+   },
+   "card": {
+    "title": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat."
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "Der Zustand vor der Korrektur, wie ihn der Testlauf festgehalten hat.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": false,
+   "hold": 9,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  },
+  {
+   "id": "seite",
+   "frame": "frames/01.webp",
+   "pre": null,
+   "caption": "Die Seite, die der Leser geöffnet hat: Scan 198.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.6254,
+    0.06,
+    0.3746,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 4,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198"
+  },
+  {
+   "id": "frage",
+   "frame": "frames/02.webp",
+   "pre": null,
+   "caption": "Die Frage des Tests, im Reiter „Anfrage“ gestellt: What does Goldbach conjecture in this letter about every number greater than 2?",
+   "key": [],
+   "target": [
+    0.9562,
+    0.7241,
+    0.0438,
+    0.0913
+   ],
+   "clicks": 1,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 5,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198&bedeutung=1"
+  },
+  {
+   "id": "antwort",
+   "frame": "frames/03.webp",
+   "pre": null,
+   "caption": "Die Antwort heute: sie nennt three prime.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": [
+    0.7031,
+    0.06,
+    0.2969,
+    0.94
+   ],
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/live/euler-oo-iv/eulerOO-IVA/978-3-0348-0892-7?p=198&bedeutung=1"
+  },
+  {
+   "id": "tests",
+   "kind": "card",
+   "card": {
+    "kicker": "Monitum EULER-6",
+    "title": "Korrigiert und geprüft",
+    "figures": [
+     {
+      "v": "1",
+      "k": "Testinstanzen"
+     },
+     {
+      "v": "1",
+      "k": "gaben vorher den Mangel wieder"
+     },
+     {
+      "v": "1 / 1",
+      "k": "bestehen jetzt"
+     }
+    ],
+    "lines": [
+     "Die Einheit einer Briefseite ist der Brief: alle seine Seiten werden gelesen (wie EULER-3)."
+    ]
+   },
+   "frame": null,
+   "pre": null,
+   "caption": "1 von 1 Testinstanzen bestehen; jede spätere Änderung muss sie bestehen.",
+   "key": [],
+   "target": null,
+   "clicks": 0,
+   "focus": null,
+   "zoom": null,
+   "chrome": true,
+   "hold": 8,
+   "tour": true,
+   "cards": [],
+   "url": "https://famulus.lettre.ai/euler/"
+  }
+ ]
+}
